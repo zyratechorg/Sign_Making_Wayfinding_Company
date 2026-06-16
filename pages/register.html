@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Signova Studio</title>
+  <meta name="description" content="Create a template account at Signova Studio to manage and save your spatial signage estimates.">
+
+  <!-- SEO Links -->
+  <link rel="canonical" href="https://signovastudio.com/pages/register.html">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-style">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  
+  <!-- Main Script -->
+  <script src="../assets/js/main.js" defer></script>
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body class="auth-page">
+
+  <!-- Skip to Content Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top-Right Controls Container (Floating in corner) -->
+  <div class="auth-header-controls d-flex gap-2">
+    <button class="control-btn theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+      <i class="bi bi-moon-fill" aria-hidden="true"></i>
+    </button>
+    <button class="control-btn rtl-toggle" aria-label="Toggle RTL" title="Toggle RTL">
+      RTL
+    </button>
+  </div>
+
+  <!-- Main Centered Content -->
+  <main id="main-content" class="w-100 d-flex justify-content-center">
+    <div class="auth-card border border-light shadow-lg" style="max-width: 550px;">
+      <div class="text-center mb-5">
+        <a class="navbar-brand-custom justify-content-center mb-3 d-flex" href="home-1.html" style="font-size: 2rem;">
+          SIGNOVA<span>.</span>
+        </a>
+        <h1 class="h3 mb-2" style="color: var(--primary-color);">Create Account</h1>
+        <p class="body-text small">Register to coordinate with spatial designers</p>
+      </div>
+
+      <!-- Social Logins -->
+      <a href="#" class="social-login-btn">
+        <i class="bi bi-google"></i> Continue with Google
+      </a>
+      <a href="#" class="social-login-btn mb-4">
+        <i class="bi bi-apple"></i> Continue with Apple
+      </a>
+
+      <div class="d-flex align-items-center mb-4 text-muted small">
+        <div class="flex-grow-1 border-bottom border-light"></div>
+        <div class="px-3">or continue with email</div>
+        <div class="flex-grow-1 border-bottom border-light"></div>
+      </div>
+
+      <!-- Registration Form -->
+      <form class="validated-form" novalidate>
+        <div class="row">
+          <div class="col-md-6 form-group-premium">
+            <label for="regFirstName" class="form-label-premium">First Name</label>
+            <input type="text" id="regFirstName" class="form-control-premium" required>
+            <span class="form-error-msg">Please enter first name.</span>
+          </div>
+          <div class="col-md-6 form-group-premium">
+            <label for="regLastName" class="form-label-premium">Last Name</label>
+            <input type="text" id="regLastName" class="form-control-premium" required>
+            <span class="form-error-msg">Please enter last name.</span>
+          </div>
+        </div>
+
+        <div class="form-group-premium">
+          <label for="regEmail" class="form-label-premium">Email Address</label>
+          <input type="email" id="regEmail" class="form-control-premium" required>
+          <span class="form-error-msg">Please enter a valid email.</span>
+        </div>
+
+        <div class="form-group-premium">
+          <label for="regPassword" class="form-label-premium">Password</label>
+          <div class="password-toggle-wrapper">
+            <input type="password" id="regPassword" class="form-control-premium" required>
+            <button type="button" class="password-toggle-btn" aria-label="Toggle password visibility">
+              <i class="bi bi-eye-fill"></i>
+            </button>
+          </div>
+          <span class="form-error-msg">Please enter your password.</span>
+        </div>
+
+        <div class="form-group-premium">
+          <label for="confirmPassword" class="form-label-premium">Confirm Password</label>
+          <div class="password-toggle-wrapper">
+            <input type="password" id="confirmPassword" class="form-control-premium" required>
+            <button type="button" class="password-toggle-btn" aria-label="Toggle password visibility">
+              <i class="bi bi-eye-fill"></i>
+            </button>
+          </div>
+          <span class="form-error-msg">Passwords must match.</span>
+        </div>
+
+        <button type="submit" class="btn-premium btn-premium-primary w-100 py-3 mb-4 mt-3">Register</button>
+
+        <div class="text-center text-muted small">
+          Already have an account? <a href="login.html" class="text-secondary text-decoration-none fw-medium" style="color: var(--secondary-color) !important;">Sign In</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Success Indicator Modal -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-0 border-0 p-4" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+        <div class="modal-body text-center">
+          <i class="bi bi-check-circle-fill text-success fs-1 mb-3 d-inline-block" style="color: var(--secondary-color) !important;"></i>
+          <h3 class="mb-3" style="color: var(--primary-color);">Account Created</h3>
+          <p class="body-text mb-4">Your template account has been successfully created.</p>
+          <a href="login.html" class="btn-premium btn-premium-primary">Go to Sign In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

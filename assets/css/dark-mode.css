@@ -1,0 +1,63 @@
+[data-theme="dark"] {
+  /* Brand specifications for Dark Mode */
+  --bg-color: #080C10;         /* Near black background */
+  --section-bg: #0D131A;       /* Soft gray/dark charcoal sections */
+  --card-bg: #121820;          /* Dark charcoal cards */
+  --text-color: #F1F4F8;       /* High-contrast off-white body text */
+  --text-muted: #8A9BB0;       /* Muted blue-grey text */
+  --border-color: rgba(200, 121, 65, 0.15); /* Copper-tinted subtle border */
+  --header-bg: rgba(8, 12, 16, 0.9);
+  
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Custom dark-mode color adaptations */
+[data-theme="dark"] .navbar-custom {
+  border-bottom: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .social-login-btn:hover {
+  background-color: var(--section-bg);
+  border-color: var(--secondary-color);
+}
+
+[data-theme="dark"] .form-control-premium {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .form-control-premium:focus {
+  background-color: var(--bg-color);
+  border-color: var(--secondary-color);
+}
+
+[data-theme="dark"] .btn-premium-secondary {
+  border-color: var(--border-color);
+  color: var(--text-color);
+}
+
+[data-theme="dark"] .btn-premium-secondary:hover {
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+}
+
+[data-theme="dark"] .filter-btn:hover,
+[data-theme="dark"] .filter-btn.active {
+  color: #ffffff;
+}
+
+[data-theme="dark"] ::placeholder {
+  color: var(--text-muted) !important;
+  opacity: 0.6;
+}
+
+/* Soft transition overlay for dark theme */
+[data-theme="dark"] .card-premium {
+  background-color: var(--card-bg);
+}
+
+[data-theme="dark"] .card-icon {
+  background-color: rgba(200, 121, 65, 0.12);
+}
