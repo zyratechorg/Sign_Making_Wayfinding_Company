@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light" dir="ltr">
 <head>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio | Signova Studio</title>
@@ -26,6 +28,11 @@
 </head>
 <body>
 
+  <!-- Scroll Progress Indicator Bar -->
+  <div class="scroll-progress-container" role="presentation">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
   <!-- Skip to Content Link -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -35,7 +42,7 @@
       <div class="container">
         <!-- Logo -->
         <a class="navbar-brand-custom" href="home-1.html">
-          SIGNOVA<span>.</span>
+          <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA
         </a>
 
         <!-- Right Side: Controls and Desktop Menu -->
@@ -46,8 +53,8 @@
                 Home
               </a>
               <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdown">
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1 (Classic)</a></li>
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2 (Creative)</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2</a></li>
               </ul>
             </li>
             <li class="nav-item">
@@ -58,9 +65,6 @@
             </li>
             <li class="nav-item">
               <a class="nav-link-custom active" href="portfolio.html">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link-custom" href="blog.html">Blog</a>
             </li>
             <li class="nav-item">
               <a class="nav-link-custom" href="contact.html">Contact</a>
@@ -81,10 +85,18 @@
           <a href="contact.html" class="btn-premium btn-premium-primary">Get Quote</a>
         </div>
 
-        <!-- Mobile Toggler -->
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
-          <i class="bi bi-list fs-2 text-dark"></i>
-        </button>
+        <!-- Mobile Controls & Toggler -->
+        <div class="d-flex align-items-center gap-2">
+          <button class="control-btn theme-toggle d-lg-none" aria-label="Toggle theme">
+            <i class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+          <button class="control-btn rtl-toggle d-lg-none" aria-label="Toggle RTL">
+            RTL
+          </button>
+          <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-dark"></i>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -92,16 +104,16 @@
   <!-- Mobile Offcanvas Menu -->
   <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
     <div class="offcanvas-header border-bottom border-light">
-      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel">SIGNOVA.</h5>
+      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h5>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav gap-3 mb-4">
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="home-1.html">Home 1 (Classic)</a>
+          <a class="nav-link-custom d-block py-2" href="home-1.html">Home 1</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2 (Creative)</a>
+          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2</a>
         </li>
         <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="services.html">Services</a>
@@ -113,24 +125,10 @@
           <a class="nav-link-custom d-block py-2 active" href="portfolio.html">Portfolio</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="blog.html">Blog</a>
-        </li>
-        <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="contact.html">Contact</a>
         </li>
       </ul>
       <div class="d-flex flex-column gap-3">
-        <div class="d-flex justify-content-between align-items-center border-top border-bottom py-3 my-2 border-light">
-          <span class="fw-medium">Preferences</span>
-          <div class="d-flex gap-2">
-            <button class="control-btn theme-toggle" aria-label="Toggle theme">
-              <i class="bi bi-moon-fill" aria-hidden="true"></i>
-            </button>
-            <button class="control-btn rtl-toggle" aria-label="Toggle RTL">
-              RTL
-            </button>
-          </div>
-        </div>
         <a href="login.html" class="btn-premium btn-premium-secondary w-100 text-center">Login</a>
         <a href="contact.html" class="btn-premium btn-premium-primary w-100 text-center">Get Quote</a>
       </div>
@@ -140,13 +138,19 @@
   <main id="main-content" style="margin-top: 85px;">
 
     <!-- Portfolio Hero -->
-    <section class="section-padding bg-light text-center">
-      <div class="container">
-        <div class="row justify-content-center">
+    <section class="section-padding position-relative text-center text-white overflow-hidden" style="padding-top: 100px; padding-bottom: 100px;">
+      <!-- Background Image with Overlay -->
+      <div class="position-absolute top-0 start-0 w-100 h-100" style="z-index: -2;">
+        <img src="../assets/images/portfolio_hero.png" alt="Showroom with abstract metallic signage panels" class="w-100 h-100" style="object-fit: cover;">
+      </div>
+      <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark" style="z-index: -1; opacity: 0.6;"></div>
+
+      <div class="container" style="z-index: 1;">
+        <div class="row justify-content-center reveal-on-scroll">
           <div class="col-lg-8">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Featured Works</span>
-            <h1 class="mb-4">Portfolio Showcase</h1>
-            <p class="body-text fs-5 mb-0 px-lg-4">
+            <h1 class="text-white mb-4">Portfolio Showcase</h1>
+            <p class="body-text text-white-50 fs-5 mb-0 px-lg-4">
               Explore our custom architectural sign fabrication and wayfinding system installations across retail, corporate, and hospitality sectors.
             </p>
           </div>
@@ -169,9 +173,9 @@
           </div>
         </div>
 
-        <div class="portfolio-grid row g-4">
+        <div class="portfolio-grid">
           <!-- Project 1 (Retail) -->
-          <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="retail">
+          <div class="portfolio-item-col reveal-on-scroll" data-category="retail">
             <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project1Modal">
               <img src="../assets/images/portfolio_sign.png" alt="Aura Boutique exterior backlit brass sign board">
               <div class="portfolio-info">
@@ -183,7 +187,7 @@
           </div>
 
           <!-- Project 2 (Corporate) -->
-          <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="corporate">
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-1" data-category="corporate">
             <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project2Modal">
               <img src="../assets/images/hero_home1.png" alt="Nova Corp lobby frosted glass double plate directory sign">
               <div class="portfolio-info">
@@ -195,7 +199,7 @@
           </div>
 
           <!-- Project 3 (Hospitality) -->
-          <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="hospitality">
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-2" data-category="hospitality">
             <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project3Modal">
               <img src="../assets/images/hero_home2.png" alt="Miramar Resort direction map and corridor plaque markers">
               <div class="portfolio-info">
@@ -207,13 +211,109 @@
           </div>
 
           <!-- Project 4 (Event) -->
-          <div class="col-md-6 col-lg-4 portfolio-item-col" data-category="event">
+          <div class="portfolio-item-col reveal-on-scroll" data-category="event">
             <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project4Modal">
               <img src="../assets/images/about_studio.png" alt="Design Expo geometric framing system for direction guides">
               <div class="portfolio-info">
                 <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Exhibition</span>
                 <h3>Design Expo</h3>
                 <p>Modular temporary structural towers.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 (Retail) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-1" data-category="retail">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project5Modal">
+              <img src="../assets/images/portfolio_project_5.png" alt="Vanguard Plaza outdoor stone and metal directory pylon">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Retail Facade</span>
+                <h3>Vanguard Plaza</h3>
+                <p>Granite and bronze outdoor directories.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 (Corporate) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-2" data-category="corporate">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project6Modal">
+              <img src="../assets/images/portfolio_project_6.png" alt="Apex Tower lobby titanium and frosted glass directory plaques">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Corporate</span>
+                <h3>Apex Tower</h3>
+                <p>Titanium and frosted glass wall sign boards.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 (Hospitality) -->
+          <div class="portfolio-item-col reveal-on-scroll" data-category="hospitality">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project7Modal">
+              <img src="../assets/images/portfolio_project_7.png" alt="Aether Spa teak and dark slate wayfinding marker">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Hospitality</span>
+                <h3>Aether Spa</h3>
+                <p>Natural slate and teak wood outdoor directional guide.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 (Event) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-1" data-category="event">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project8Modal">
+              <img src="../assets/images/portfolio_project_8.png" alt="NeoCon Pavilion modular exhibition guiding towers">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Exhibition</span>
+                <h3>NeoCon Pavilion</h3>
+                <p>Modular metal structure and illuminated textile banners.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 (Hospitality) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-2" data-category="hospitality">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project9Modal">
+              <img src="../assets/images/portfolio_project_9.png" alt="Solas Restaurant backlit hanging round copper sign plate">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Hospitality</span>
+                <h3>Solas Restaurant</h3>
+                <p>Backlit brushed copper hanging facade blade sign.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 10 (Retail) -->
+          <div class="portfolio-item-col reveal-on-scroll" data-category="retail">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project10Modal">
+              <img src="../assets/images/portfolio_project_10.png" alt="Luminary Theater dark titanium and glowing glass entrance marquee">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Retail Facade</span>
+                <h3>Luminary Theater</h3>
+                <p>Modern illuminated entrance marquee signage.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 11 (Corporate) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-1" data-category="corporate">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project11Modal">
+              <img src="../assets/images/portfolio_project_11.png" alt="Helix Lab frosted glass and anodized aluminum lobby totem">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Corporate</span>
+                <h3>Helix Lab</h3>
+                <p>Frosted glass and anodized aluminum totem sign.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 12 (Hospitality) -->
+          <div class="portfolio-item-col reveal-on-scroll reveal-delay-2" data-category="hospitality">
+            <div class="portfolio-item cursor-pointer" data-bs-toggle="modal" data-bs-target="#project12Modal">
+              <img src="../assets/images/portfolio_project_12.png" alt="Oasis Resort weathered corten steel and stone guidepost">
+              <div class="portfolio-info">
+                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Hospitality</span>
+                <h3>Oasis Resort</h3>
+                <p>Weathered corten steel and slate resort direction guide.</p>
               </div>
             </div>
           </div>
@@ -350,6 +450,262 @@
       </div>
     </div>
 
+    <!-- Modal 5 -->
+    <div class="modal fade" id="project5Modal" tabindex="-1" aria-labelledby="project5ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project5ModalLabel">Vanguard Plaza - Retail Facade</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_5.png" alt="Vanguard Plaza signage mockup" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  A high-end retail plaza pylon directory. Constructed from granite slab bases and dark steel paneling, accented with laser-cut brushed bronze detailing. The system uses subtle ground-recessed spotlights for ambient night readability.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Vanguard Holdings</li>
+                  <li class="mb-2"><strong>Materials:</strong> Granite, Dark Steel, Bronze</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 1000mm x 2800mm</li>
+                  <li><strong>Location:</strong> Plaza Courtyard</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div class="modal fade" id="project6Modal" tabindex="-1" aria-labelledby="project6ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project6ModalLabel">Apex Tower - Corporate Offices</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_6.png" alt="Apex Tower directory signs" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  Sleek lobby wayfinding directory panels featuring floating, tempered frosted glass plates mounted on brushed black titanium backplates. The panels present a modular slat system for seamless tenant updates.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Apex Development</li>
+                  <li class="mb-2"><strong>Materials:</strong> Black Titanium, Frosted Glass</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 1500mm x 2000mm</li>
+                  <li><strong>Location:</strong> Main Lobby</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div class="modal fade" id="project7Modal" tabindex="-1" aria-labelledby="project7ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project7ModalLabel">Aether Spa - Hospitality Wayfinding</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_7.png" alt="Aether Spa direction marker" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  Organic outdoor signs made from dark natural slate panels inlaid in rich, sustainably sourced oiled teak wood frames. Minimalist brushed brass direction indicators guide guests across resort gardens and spa zones.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Aether Wellness Resort</li>
+                  <li class="mb-2"><strong>Materials:</strong> Oiled Teak, Natural Slate, Brass</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 600mm x 1400mm</li>
+                  <li><strong>Location:</strong> Garden Paths</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 8 -->
+    <div class="modal fade" id="project8Modal" tabindex="-1" aria-labelledby="project8ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project8ModalLabel">NeoCon Pavilion - Exhibition towers</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_8.png" alt="NeoCon Pavilion modular towers" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  Custom exhibition guidance structures engineered with lightweight, powder-coated black steel frames and high-tension backlit canvas graphics. The towers feature quick-locking joint systems for easy assembly and transport.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> NeoCon Exhibitions</li>
+                  <li class="mb-2"><strong>Materials:</strong> Steel, Backlit Textile</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 900mm x 2600mm</li>
+                  <li><strong>Location:</strong> Expo Hall 3</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 9 -->
+    <div class="modal fade" id="project9Modal" tabindex="-1" aria-labelledby="project9ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project9ModalLabel">Solas Restaurant - Hospitality Facade</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_9.png" alt="Solas Restaurant blade sign" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  A premium circular projection blade sign hanging from a custom hand-forged wrought iron wall bracket. Fabricated in oxidized brushed copper, featuring an edge-lit amber LED diffuser for warm halo lighting.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Solas Dining Group</li>
+                  <li class="mb-2"><strong>Materials:</strong> Brushed Copper, Wrought Iron, LEDs</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 700mm diameter</li>
+                  <li><strong>Location:</strong> Main Street Facade</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 10 -->
+    <div class="modal fade" id="project10Modal" tabindex="-1" aria-labelledby="project10ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project10ModalLabel">Luminary Theater - Retail Facade</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_10.png" alt="Luminary Theater entrance marquee" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  A high-end theater entry marquee structure consisting of dark anodized titanium framework, floating structural glass panel arrays, and architectural geometric light channels. Warm, dimmable LED backlights create a rich sense of depth.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Luminary Entertainment</li>
+                  <li class="mb-2"><strong>Materials:</strong> Titanium, Tempered Glass, LEDs</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 4200mm x 1500mm</li>
+                  <li><strong>Location:</strong> Theater Entrance</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 11 -->
+    <div class="modal fade" id="project11Modal" tabindex="-1" aria-labelledby="project11ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project11ModalLabel">Helix Lab - Corporate Offices</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_11.png" alt="Helix Lab directional totem" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  A premium floor directional totem designed for a research facility lobby. Features a heavy-duty satin anodized aluminum chassis, custom-etched sandblasted frosted glass, and integrated neon cyan LED edge illumination.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Helix Sciences Group</li>
+                  <li class="mb-2"><strong>Materials:</strong> Frosted Glass, Satin Aluminum</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 800mm x 2200mm</li>
+                  <li><strong>Location:</strong> Research Wing Lobby</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 12 -->
+    <div class="modal fade" id="project12Modal" tabindex="-1" aria-labelledby="project12ModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-0 border-0" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+          <div class="modal-header border-bottom border-light">
+            <h3 class="h5 modal-title" id="project12ModalLabel">Oasis Resort - Hospitality Wayfinding</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <img src="../assets/images/portfolio_project_12.png" alt="Oasis Resort directional guidepost" class="img-fluid mb-4 w-100" style="height: 350px; object-fit: cover;">
+            <div class="row gy-4">
+              <div class="col-md-8">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Project Summary</h4>
+                <p class="body-text">
+                  A bespoke resort path guide built to withstand desert conditions. Constructed from raw corten steel panels that naturally patina over time, fitted with slate directional markers and ambient downlights.
+                </p>
+              </div>
+              <div class="col-md-4">
+                <h4 class="h5 text-secondary" style="color: var(--secondary-color);">Details</h4>
+                <ul class="list-unstyled small body-text">
+                  <li class="mb-2"><strong>Client:</strong> Oasis Hotel Group</li>
+                  <li class="mb-2"><strong>Materials:</strong> Corten Steel, Natural Slate</li>
+                  <li class="mb-2"><strong>Dimensions:</strong> 500mm x 1800mm</li>
+                  <li><strong>Location:</strong> Pathway Intersection</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </main>
 
   <!-- Footer -->
@@ -358,7 +714,7 @@
       <div class="row g-5">
         <!-- Logo & Description -->
         <div class="col-lg-4">
-          <h4 class="text-white mb-4">SIGNOVA<span>.</span></h4>
+          <h4 class="text-white mb-4"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h4>
           <p class="mb-4">
             High-end sign manufacturing and architectural wayfinding studio. Shaping corporate spaces with structural typography and clean material selections.
           </p>
@@ -366,15 +722,14 @@
             <a href="#" class="text-white-50" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
             <a href="#" class="text-white-50" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
             <a href="#" class="text-white-50" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
-            <a href="#" class="text-white-50" aria-label="Pinterest"><i class="bi bi-pinterest fs-5"></i></a>
           </div>
         </div>
         <!-- Quick Links -->
         <div class="col-sm-6 col-lg-2">
           <h5>Menu</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="home-1.html">Home 1 (Classic)</a></li>
-            <li class="footer-link-item"><a href="home-2.html">Home 2 (Creative)</a></li>
+            <li class="footer-link-item"><a href="home-1.html">Home 1</a></li>
+            <li class="footer-link-item"><a href="home-2.html">Home 2</a></li>
             <li class="footer-link-item"><a href="services.html">Services</a></li>
             <li class="footer-link-item"><a href="about.html">About</a></li>
             <li class="footer-link-item"><a href="portfolio.html">Portfolio</a></li>
@@ -384,7 +739,6 @@
         <div class="col-sm-6 col-lg-2">
           <h5>Resources</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="blog.html">Blog</a></li>
             <li class="footer-link-item"><a href="contact.html">Contact</a></li>
             <li class="footer-link-item"><a href="coming-soon.html">Coming Soon</a></li>
             <li class="footer-link-item"><a href="404.html">404 Error</a></li>

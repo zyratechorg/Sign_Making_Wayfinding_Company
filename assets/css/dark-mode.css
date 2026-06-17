@@ -1,15 +1,19 @@
 [data-theme="dark"] {
   /* Brand specifications for Dark Mode */
-  --bg-color: #080C10;         /* Near black background */
-  --section-bg: #0D131A;       /* Soft gray/dark charcoal sections */
-  --card-bg: #121820;          /* Dark charcoal cards */
+  --bg-color: #05080c;         /* Sleek midnight black background */
+  --section-bg: #070c12;       /* Rich dark sections */
+  --card-bg: #0a1017;          /* Dark charcoal glass cards */
   --text-color: #F1F4F8;       /* High-contrast off-white body text */
   --text-muted: #8A9BB0;       /* Muted blue-grey text */
-  --border-color: rgba(200, 121, 65, 0.15); /* Copper-tinted subtle border */
-  --header-bg: rgba(8, 12, 16, 0.9);
+  --border-color: rgba(200, 121, 65, 0.18); /* Copper-tinted subtle border */
+  --header-bg: rgba(5, 8, 12, 0.85);
+  --glass-bg: rgba(10, 16, 23, 0.75);
+  --glass-border: rgba(200, 121, 65, 0.15);
   
-  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.3);
-  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.75), 0 0 20px rgba(200, 121, 65, 0.06);
+  --glow-color: rgba(200, 121, 65, 0.25);
+  --glow-color-hover: rgba(200, 121, 65, 0.5);
 }
 
 /* Custom dark-mode color adaptations */
@@ -60,4 +64,123 @@
 
 [data-theme="dark"] .card-icon {
   background-color: rgba(200, 121, 65, 0.12);
+}
+
+/* --- Added Dark Mode Overrides for Entire Website Compatibility --- */
+
+/* 1. Global Section Backgrounds */
+[data-theme="dark"] .bg-white {
+  background-color: var(--bg-color) !important;
+}
+
+[data-theme="dark"] .bg-light {
+  background-color: var(--section-bg) !important;
+}
+
+/* 2. Heading Texts (Overriding navy brand-spec colors) */
+[data-theme="dark"] h1, [data-theme="dark"] .h1,
+[data-theme="dark"] h2, [data-theme="dark"] .h2,
+[data-theme="dark"] h3, [data-theme="dark"] .h3,
+[data-theme="dark"] h4, [data-theme="dark"] .h4,
+[data-theme="dark"] h5, [data-theme="dark"] .h5,
+[data-theme="dark"] h6, [data-theme="dark"] .h6 {
+  color: var(--text-color) !important;
+}
+
+/* 3. Text and Muted Colors */
+[data-theme="dark"] .text-dark {
+  color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* 4. Navbar & Mobile Offcanvas Menu Adjustments */
+[data-theme="dark"] .navbar-brand-custom {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .navbar-toggler i {
+  color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .offcanvas-header {
+  border-bottom-color: var(--border-color) !important;
+}
+
+/* 5. Dropdown Menu Overrides */
+[data-theme="dark"] .dropdown-menu {
+  background-color: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: var(--text-color) !important;
+}
+
+[data-theme="dark"] .dropdown-item:hover {
+  background-color: rgba(200, 121, 65, 0.12) !important;
+  color: var(--secondary-color) !important;
+}
+
+/* 6. Border Overrides */
+[data-theme="dark"] .border,
+[data-theme="dark"] .border-top,
+[data-theme="dark"] .border-bottom,
+[data-theme="dark"] .border-start,
+[data-theme="dark"] .border-end,
+[data-theme="dark"] .border-light {
+  border-color: var(--border-color) !important;
+}
+
+/* 7. Close Buttons (Hamburger menu, modals, offcanvas) */
+[data-theme="dark"] .btn-close {
+  filter: invert(1) grayscale(1) brightness(2) !important;
+}
+
+/* 8. Primary Buttons Style Inversion */
+[data-theme="dark"] .btn-premium-primary {
+  background-color: #172a46 !important;
+  border-color: rgba(200, 121, 65, 0.35) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(23, 42, 70, 0.45) !important;
+}
+
+[data-theme="dark"] .btn-premium-primary:hover {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--secondary-color) !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 20px rgba(200, 121, 65, 0.25) !important;
+}
+
+/* 9. Gradient Overlay Refinements (Using Midnight Black instead of navy) */
+[data-theme="dark"] .material-card::before {
+  background: linear-gradient(180deg, rgba(5, 8, 12, 0) 0%, rgba(5, 8, 12, 0.9) 100%) !important;
+}
+
+[data-theme="dark"] .portfolio-info {
+  background: linear-gradient(180deg, rgba(5, 8, 12, 0) 0%, rgba(5, 8, 12, 0.98) 100%) !important;
+}
+
+/* 10. Footer Section */
+[data-theme="dark"] .footer-custom {
+  background-color: var(--card-bg) !important;
+  border-top: 1px solid var(--border-color) !important;
+}
+
+/* 11. Custom Dark Scrollbar */
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 10px;
+}
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: var(--card-bg);
+  border: 2px solid var(--bg-color);
+  border-radius: 5px;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-color);
 }

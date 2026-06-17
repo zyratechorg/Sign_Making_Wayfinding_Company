@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Preview</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fa;
+      padding: 50px;
+    }
+    .preview-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .header-preview-light {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(11, 31, 58, 0.08);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .header-preview-dark {
+      background: #05080c;
+      border: 1px solid rgba(200, 121, 65, 0.18);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .brand-title-light {
+      color: #0B1F3A;
+      font-weight: 500;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+    .brand-title-dark {
+      color: #ffffff;
+      font-weight: 500;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+    }
+    .logo-container {
+      margin-right: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-container">
+    <h2>Light Navbar Logo Preview</h2>
+    <div class="header-preview-light">
+      <a class="brand-title-light" href="#">
+        <span class="logo-container">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F5A87B"/>
+                <stop offset="50%" stop-color="#C87941"/>
+                <stop offset="100%" stop-color="#884218"/>
+              </linearGradient>
+              <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.05"/>
+            <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.6"/>
+            <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.4"/>
+            <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/>
+            <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/>
+            <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/>
+            <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.8"/>
+            <circle cx="16" cy="9" r="1" fill="#FFFFFF"/>
+            <circle cx="16" cy="16" r="1" fill="#FFFFFF"/>
+            <circle cx="16" cy="23" r="1" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        SIGNOVA
+      </a>
+    </div>
+
+    <h2>Dark / Footer Logo Preview</h2>
+    <div class="header-preview-dark">
+      <a class="brand-title-dark" href="#">
+        <span class="logo-container">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoCopperDark" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F5A87B"/>
+                <stop offset="50%" stop-color="#C87941"/>
+                <stop offset="100%" stop-color="#884218"/>
+              </linearGradient>
+              <linearGradient id="logoTitaniumDark" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <circle cx="16" cy="16" r="14" fill="url(#logoCopperDark)" opacity="0.05"/>
+            <path d="M16 4V28" stroke="url(#logoTitaniumDark)" stroke-width="1" stroke-dasharray="2 2" opacity="0.6"/>
+            <path d="M4 16H28" stroke="url(#logoTitaniumDark)" stroke-width="1" stroke-dasharray="2 2" opacity="0.4"/>
+            <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopperDark)" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopperDark)" opacity="0.15"/>
+            <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopperDark)"/>
+            <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopperDark)" opacity="0.85"/>
+            <path d="M15 8H17V24H15V8Z" fill="url(#logoTitaniumDark)" opacity="0.8"/>
+            <circle cx="16" cy="9" r="1" fill="#FFFFFF"/>
+            <circle cx="16" cy="16" r="1" fill="#FFFFFF"/>
+            <circle cx="16" cy="23" r="1" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        SIGNOVA
+      </a>
+    </div>
+  </div>
+</body>
+</html>

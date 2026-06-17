@@ -35,7 +35,7 @@
       <div class="container">
         <!-- Logo -->
         <a class="navbar-brand-custom" href="home-1.html">
-          SIGNOVA<span>.</span>
+          <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA
         </a>
 
         <!-- Right Side: Controls and Desktop Menu -->
@@ -46,8 +46,8 @@
                 Home
               </a>
               <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdown">
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1 (Classic)</a></li>
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2 (Creative)</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2</a></li>
               </ul>
             </li>
             <li class="nav-item">
@@ -58,9 +58,6 @@
             </li>
             <li class="nav-item">
               <a class="nav-link-custom" href="portfolio.html">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link-custom" href="blog.html">Blog</a>
             </li>
             <li class="nav-item">
               <a class="nav-link-custom active" href="contact.html">Contact</a>
@@ -81,10 +78,18 @@
           <a href="contact.html" class="btn-premium btn-premium-primary">Get Quote</a>
         </div>
 
-        <!-- Mobile Toggler -->
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
-          <i class="bi bi-list fs-2 text-dark"></i>
-        </button>
+        <!-- Mobile Controls & Toggler -->
+        <div class="d-flex align-items-center gap-2">
+          <button class="control-btn theme-toggle d-lg-none" aria-label="Toggle theme">
+            <i class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+          <button class="control-btn rtl-toggle d-lg-none" aria-label="Toggle RTL">
+            RTL
+          </button>
+          <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-dark"></i>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -92,16 +97,16 @@
   <!-- Mobile Offcanvas Menu -->
   <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
     <div class="offcanvas-header border-bottom border-light">
-      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel">SIGNOVA.</h5>
+      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h5>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav gap-3 mb-4">
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="home-1.html">Home 1 (Classic)</a>
+          <a class="nav-link-custom d-block py-2" href="home-1.html">Home 1</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2 (Creative)</a>
+          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2</a>
         </li>
         <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="services.html">Services</a>
@@ -113,24 +118,10 @@
           <a class="nav-link-custom d-block py-2" href="portfolio.html">Portfolio</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="blog.html">Blog</a>
-        </li>
-        <li class="nav-item">
           <a class="nav-link-custom d-block py-2 active" href="contact.html">Contact</a>
         </li>
       </ul>
       <div class="d-flex flex-column gap-3">
-        <div class="d-flex justify-content-between align-items-center border-top border-bottom py-3 my-2 border-light">
-          <span class="fw-medium">Preferences</span>
-          <div class="d-flex gap-2">
-            <button class="control-btn theme-toggle" aria-label="Toggle theme">
-              <i class="bi bi-moon-fill" aria-hidden="true"></i>
-            </button>
-            <button class="control-btn rtl-toggle" aria-label="Toggle RTL">
-              RTL
-            </button>
-          </div>
-        </div>
         <a href="login.html" class="btn-premium btn-premium-secondary w-100 text-center">Login</a>
         <a href="contact.html" class="btn-premium btn-premium-primary w-100 text-center">Get Quote</a>
       </div>
@@ -140,13 +131,19 @@
   <main id="main-content" style="margin-top: 85px;">
 
     <!-- Contact Hero -->
-    <section class="section-padding bg-light text-center">
-      <div class="container">
+    <section class="section-padding position-relative text-center text-white overflow-hidden" style="padding-top: 100px; padding-bottom: 100px;">
+      <!-- Background Image with Overlay -->
+      <div class="position-absolute top-0 start-0 w-100 h-100" style="z-index: -2;">
+        <img src="../assets/images/contact_hero.png" alt="Signage workspace blueprint and tools" class="w-100 h-100" style="object-fit: cover;">
+      </div>
+      <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark" style="z-index: -1; opacity: 0.65;"></div>
+
+      <div class="container" style="z-index: 1;">
         <div class="row justify-content-center">
           <div class="col-lg-8">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Connect</span>
-            <h1 class="mb-4">Let's Define Your Space</h1>
-            <p class="body-text fs-5 mb-0 px-lg-4">
+            <h1 class="text-white mb-4">Let's Define Your Space</h1>
+            <p class="body-text text-white-50 fs-5 mb-0 px-lg-4">
               Connect with our signage design engineers to discuss blueprints, material tolerances, and structural anchors.
             </p>
           </div>
@@ -157,54 +154,60 @@
     <!-- Map & Form Section -->
     <section class="section-padding bg-white">
       <div class="container">
-        <div class="row g-5">
+        <div class="row g-5 align-items-center">
           <!-- Contact Details / Info -->
           <div class="col-lg-5">
-            <div class="pe-lg-4">
+            <div class="pe-lg-4 text-center">
               <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Studio Desk</span>
               <h2 class="mb-4">Office & Studio Locations</h2>
               <p class="body-text mb-5">
                 We design and engineer signs from our headquarters, shipping and mounting custom systems globally.
               </p>
 
-              <div class="d-flex flex-column gap-4 mb-5">
-                <div class="d-flex gap-3">
+              <div class="d-flex flex-column gap-4 mb-5 align-items-center">
+                <div class="d-flex flex-column align-items-center text-center gap-2">
                   <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-geo-alt"></i></div>
                   <div>
                     <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Studio Headquarters</h4>
                     <p class="body-text small mb-0">88 Design Boulevard, Suite 200, Metropolis NY 10001</p>
                   </div>
                 </div>
-                <div class="d-flex gap-3">
+                <div class="d-flex flex-column align-items-center text-center gap-2">
                   <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-telephone"></i></div>
                   <div>
                     <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Inquiry Desk</h4>
                     <p class="body-text small mb-0">+1 (800) 555-7446 &bull; Monday to Friday, 9am - 6pm EST</p>
                   </div>
                 </div>
-                <div class="d-flex gap-3">
+                <div class="d-flex flex-column align-items-center text-center gap-2">
                   <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-envelope"></i></div>
                   <div>
                     <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Email Desk</h4>
                     <p class="body-text small mb-0">design@signovastudio.com &bull; engineering@signovastudio.com</p>
                   </div>
                 </div>
+                <!-- Social Media Icons -->
+                <div class="d-flex gap-3 justify-content-center mt-2">
+                  <a href="#" class="control-btn text-decoration-none" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" class="control-btn text-decoration-none" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" class="control-btn text-decoration-none" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                </div>
               </div>
 
-              <!-- Minimalist architectural grid sketch block as map placeholder -->
-              <div class="border border-light p-4 text-center text-muted" style="background-color: var(--section-bg); height: 200px; display: flex; flex-direction: column; justify-content: center; border-style: dashed !important;">
-                <i class="bi bi-map fs-1 mb-2 text-secondary" style="color: var(--secondary-color);"></i>
-                <span class="fw-medium small text-dark">Interactive Spatial Map</span>
-                <span class="small" style="font-size: 0.8rem;">Clicking here navigates coordinates to standard map coordinates.</span>
+              <!-- Interactive Google Map -->
+              <div class="border border-light p-1 mx-auto" style="background-color: var(--bg-color); height: 250px; border-radius: 8px; max-width: 400px; box-shadow: var(--shadow-sm);">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.2750379961603!2d-74.00424562424883!3d40.73061007138761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25990b2e88a09%3A0xe13c631ec19688df!2sWashington%20Square%20Park!5e0!3m2!1sen!2sus!4v1718621213456!5m2!1sen!2sus" class="w-100 h-100 border-0" style="border-radius: 6px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
               </div>
             </div>
           </div>
 
           <!-- Inquiry Form -->
           <div class="col-lg-7">
-            <div class="card-premium">
-              <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Quote Request</span>
-              <h2 class="h3 mb-4">Request a Design Proposal</h2>
+            <div class="card-premium h-auto">
+              <div class="text-center mb-4">
+                <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Quote Request</span>
+                <h2 class="h3 mb-0">Request a Design Proposal</h2>
+              </div>
               <form class="validated-form" novalidate>
                 <div class="row">
                   <div class="col-md-6 form-group-premium">
@@ -280,7 +283,7 @@
       <div class="row g-5">
         <!-- Logo & Description -->
         <div class="col-lg-4">
-          <h4 class="text-white mb-4">SIGNOVA<span>.</span></h4>
+          <h4 class="text-white mb-4"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h4>
           <p class="mb-4">
             High-end sign manufacturing and architectural wayfinding studio. Shaping corporate spaces with structural typography and clean material selections.
           </p>
@@ -288,15 +291,14 @@
             <a href="#" class="text-white-50" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
             <a href="#" class="text-white-50" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
             <a href="#" class="text-white-50" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
-            <a href="#" class="text-white-50" aria-label="Pinterest"><i class="bi bi-pinterest fs-5"></i></a>
           </div>
         </div>
         <!-- Quick Links -->
         <div class="col-sm-6 col-lg-2">
           <h5>Menu</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="home-1.html">Home 1 (Classic)</a></li>
-            <li class="footer-link-item"><a href="home-2.html">Home 2 (Creative)</a></li>
+            <li class="footer-link-item"><a href="home-1.html">Home 1</a></li>
+            <li class="footer-link-item"><a href="home-2.html">Home 2</a></li>
             <li class="footer-link-item"><a href="services.html">Services</a></li>
             <li class="footer-link-item"><a href="about.html">About</a></li>
             <li class="footer-link-item"><a href="portfolio.html">Portfolio</a></li>
@@ -306,7 +308,6 @@
         <div class="col-sm-6 col-lg-2">
           <h5>Resources</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="blog.html">Blog</a></li>
             <li class="footer-link-item"><a href="contact.html">Contact</a></li>
             <li class="footer-link-item"><a href="coming-soon.html">Coming Soon</a></li>
             <li class="footer-link-item"><a href="404.html">404 Error</a></li>

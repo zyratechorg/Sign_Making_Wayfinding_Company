@@ -13,6 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfterSlider();
   initPortfolioFilter();
   initSkeletonLoaders();
+  initScrollProgress();
+  initScrollReveal();
+  initActiveNav();
 });
 
 /**
@@ -338,4 +341,75 @@ function initSkeletonLoaders() {
       }
     });
   }, 800); // Sleek loading duration
+}
+
+/**
+ * 10. Reading Scroll Progress Indicator
+ */
+function initScrollProgress() {
+  const progressBar = document.querySelector('.scroll-progress-bar');
+  if (!progressBar) return;
+
+  window.addEventListener('scroll', () => {
+    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+    progressBar.style.width = `${scrolled}%`;
+  });
+}
+
+/**
+ * 11. Intersection Observer Scroll Reveal Trigger
+ */
+function initScrollReveal() {
+  const revealElements = document.querySelectorAll('.reveal-on-scroll, .reveal-scale, .reveal-fade');
+  if (revealElements.length === 0) return;
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        // Unobserve once revealed for performance
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.15,
+    rootMargin: '0px 0px -50px 0px' // Trigger slightly before entering viewport center
+  });
+
+  revealElements.forEach(el => {
+    revealObserver.observe(el);
+  });
+}
+
+/**
+ * 12. Active Nav Link Highlighter
+ */
+function initActiveNav() {
+  const currentPath = window.location.pathname;
+  const currentFile = currentPath.split('/').pop() || 'home-1.html';
+
+  // Remove existing active classes
+  document.querySelectorAll('.nav-link-custom, .dropdown-item').forEach(link => {
+    link.classList.remove('active');
+  });
+
+  // Add active class to matching links
+  const links = document.querySelectorAll('.nav-link-custom, .dropdown-item');
+  links.forEach(link => {
+    const href = link.getAttribute('href');
+    if (href && href === currentFile) {
+      link.classList.add('active');
+      
+      // If inside a dropdown, highlight the parent dropdown toggle
+      const dropdownMenu = link.closest('.dropdown-menu');
+      if (dropdownMenu) {
+        const dropdownToggle = dropdownMenu.previousElementSibling;
+        if (dropdownToggle && dropdownToggle.classList.contains('dropdown-toggle')) {
+          dropdownToggle.classList.add('active');
+        }
+      }
+    }
+  });
 }

@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light" dir="ltr">
 <head>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Signova Studio | Premium Sign Making & Wayfinding Company</title>
@@ -37,6 +39,11 @@
 </head>
 <body>
 
+  <!-- Scroll Progress Indicator Bar -->
+  <div class="scroll-progress-container" role="presentation">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
   <!-- Skip to Content Link for Accessibility -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -46,7 +53,7 @@
       <div class="container">
         <!-- Logo -->
         <a class="navbar-brand-custom" href="home-1.html">
-          SIGNOVA<span>.</span>
+          <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA
         </a>
 
         <!-- Right Side: Controls and Desktop Menu -->
@@ -57,8 +64,8 @@
                 Home
               </a>
               <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdown">
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1 (Classic)</a></li>
-                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2 (Creative)</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-1.html">Home 1</a></li>
+                <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2</a></li>
               </ul>
             </li>
             <li class="nav-item">
@@ -69,9 +76,6 @@
             </li>
             <li class="nav-item">
               <a class="nav-link-custom" href="portfolio.html">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link-custom" href="blog.html">Blog</a>
             </li>
             <li class="nav-item">
               <a class="nav-link-custom" href="contact.html">Contact</a>
@@ -92,10 +96,18 @@
           <a href="contact.html" class="btn-premium btn-premium-primary">Get Quote</a>
         </div>
 
-        <!-- Mobile Toggler -->
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
-          <i class="bi bi-list fs-2 text-dark"></i>
-        </button>
+        <!-- Mobile Controls & Toggler -->
+        <div class="d-flex align-items-center gap-2">
+          <button class="control-btn theme-toggle d-lg-none" aria-label="Toggle theme">
+            <i class="bi bi-moon-fill" aria-hidden="true"></i>
+          </button>
+          <button class="control-btn rtl-toggle d-lg-none" aria-label="Toggle RTL">
+            RTL
+          </button>
+          <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+            <i class="bi bi-list fs-2 text-dark"></i>
+          </button>
+        </div>
       </div>
     </nav>
   </header>
@@ -103,16 +115,16 @@
   <!-- Mobile Offcanvas Navigation Menu -->
   <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
     <div class="offcanvas-header border-bottom border-light">
-      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel">SIGNOVA.</h5>
+      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h5>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav gap-3 mb-4">
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2 active" href="home-1.html">Home 1 (Classic)</a>
+          <a class="nav-link-custom d-block py-2 active" href="home-1.html">Home 1</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2 (Creative)</a>
+          <a class="nav-link-custom d-block py-2" href="home-2.html">Home 2</a>
         </li>
         <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="services.html">Services</a>
@@ -124,24 +136,10 @@
           <a class="nav-link-custom d-block py-2" href="portfolio.html">Portfolio</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="blog.html">Blog</a>
-        </li>
-        <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="contact.html">Contact</a>
         </li>
       </ul>
       <div class="d-flex flex-column gap-3">
-        <div class="d-flex justify-content-between align-items-center border-top border-bottom py-3 my-2 border-light">
-          <span class="fw-medium">Preferences</span>
-          <div class="d-flex gap-2">
-            <button class="control-btn theme-toggle" aria-label="Toggle theme">
-              <i class="bi bi-moon-fill" aria-hidden="true"></i>
-            </button>
-            <button class="control-btn rtl-toggle" aria-label="Toggle RTL">
-              RTL
-            </button>
-          </div>
-        </div>
         <a href="login.html" class="btn-premium btn-premium-secondary w-100 text-center">Login</a>
         <a href="contact.html" class="btn-premium btn-premium-primary w-100 text-center">Get Quote</a>
       </div>
@@ -155,7 +153,7 @@
     <section class="section-padding bg-white overflow-hidden position-relative">
       <div class="container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-6">
+          <div class="col-lg-6 reveal-on-scroll">
             <span class="text-uppercase tracking-wider fw-medium mb-3 d-block text-secondary" style="letter-spacing: 0.1em; color: var(--secondary-color);">Architectural Signage Studio</span>
             <h1 class="mb-4">Crafting Signage That Defines Every Space</h1>
             <p class="body-text mb-5 pe-lg-5">
@@ -166,7 +164,7 @@
               <a href="portfolio.html" class="btn-premium btn-premium-secondary">View Portfolio</a>
             </div>
           </div>
-          <div class="col-lg-6">
+          <div class="col-lg-6 reveal-on-scroll reveal-delay-2">
             <div class="position-relative ps-lg-4">
               <div class="border border-light p-3 position-relative">
                 <!-- Skeleton Loader -->
@@ -186,7 +184,7 @@
     <!-- Section 2: Industries We Serve -->
     <section class="section-padding bg-light">
       <div class="container">
-        <div class="row mb-5 justify-content-between align-items-end">
+        <div class="row mb-5 justify-content-between align-items-end reveal-on-scroll">
           <div class="col-md-7">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Our Reach</span>
             <h2 class="mb-0">Industries We Serve</h2>
@@ -196,28 +194,28 @@
           </div>
         </div>
         <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-3 reveal-on-scroll">
             <div class="card-premium">
               <div class="card-icon"><i class="bi bi-shop fs-3"></i></div>
               <h3 class="h4 mb-3">Retail Brands</h3>
               <p class="body-text mb-0">High-visibility outdoor and facade signage designed to elevate prestige retail locations.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-3 reveal-on-scroll reveal-delay-1">
             <div class="card-premium">
               <div class="card-icon"><i class="bi bi-building fs-3"></i></div>
               <h3 class="h4 mb-3">Corporate Offices</h3>
               <p class="body-text mb-0">Sophisticated reception logos, architectural signs, and executive office branding.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-3 reveal-on-scroll reveal-delay-2">
             <div class="card-premium">
               <div class="card-icon"><i class="bi bi-cup-hot fs-3"></i></div>
               <h3 class="h4 mb-3">Hospitality</h3>
               <p class="body-text mb-0">Intuitive guest wayfinding, luxury room plaques, and menu boards for fine dining.</p>
             </div>
           </div>
-          <div class="col-md-6 col-lg-3">
+          <div class="col-md-6 col-lg-3 reveal-on-scroll reveal-delay-3">
             <div class="card-premium">
               <div class="card-icon"><i class="bi bi-calendar-event fs-3"></i></div>
               <h3 class="h4 mb-3">Events & Exhibitions</h3>
@@ -232,7 +230,7 @@
     <section class="section-padding bg-white">
       <div class="container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-5">
+          <div class="col-lg-5 reveal-on-scroll">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Core Capability</span>
             <h2 class="mb-4">Our Solutions</h2>
             <p class="body-text mb-4">
@@ -256,25 +254,25 @@
           </div>
           <div class="col-lg-7">
             <div class="row g-4">
-              <div class="col-sm-6">
+              <div class="col-sm-6 reveal-on-scroll">
                 <div class="card-premium">
                   <h3 class="h4 mb-3">Custom Sign Manufacturing</h3>
                   <p class="body-text mb-0">High-fidelity corporate and architectural signs tailored to specific spatial contexts.</p>
                 </div>
               </div>
-              <div class="col-sm-6">
+              <div class="col-sm-6 reveal-on-scroll reveal-delay-1">
                 <div class="card-premium">
                   <h3 class="h4 mb-3">Indoor Wayfinding Systems</h3>
                   <p class="body-text mb-0">Intuitive navigational guides, directories, and room signs designed for corporate workspaces.</p>
                 </div>
               </div>
-              <div class="col-sm-6">
+              <div class="col-sm-6 reveal-on-scroll reveal-delay-2">
                 <div class="card-premium">
                   <h3 class="h4 mb-3">Outdoor Architectural Signs</h3>
                   <p class="body-text mb-0">Weather-tested, wind-resistant custom storefront facades and outdoor signboards.</p>
                 </div>
               </div>
-              <div class="col-sm-6">
+              <div class="col-sm-6 reveal-on-scroll reveal-delay-3">
                 <div class="card-premium">
                   <h3 class="h4 mb-3">LED Illuminated Signs</h3>
                   <p class="body-text mb-0">Energy-efficient light installations providing clean and visible night-time branding.</p>
@@ -289,7 +287,7 @@
     <!-- Section 4: Material Expertise -->
     <section class="section-padding bg-light">
       <div class="container">
-        <div class="row mb-5 text-center justify-content-center">
+        <div class="row mb-5 text-center justify-content-center reveal-on-scroll">
           <div class="col-lg-6">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Craftsmanship</span>
             <h2>Material Expertise</h2>
@@ -298,7 +296,7 @@
         </div>
         <div class="row g-4">
           <!-- Acrylic -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll">
             <div class="material-card">
               <!-- Overlay images -->
               <img src="../assets/images/portfolio_sign.png" alt="Frosted Acrylic Material Sample">
@@ -307,7 +305,7 @@
             </div>
           </div>
           <!-- Stainless Steel -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll reveal-delay-1">
             <div class="material-card">
               <img src="../assets/images/about_studio.png" alt="Stainless Steel Material Sample">
               <h3 class="h4">Stainless Steel</h3>
@@ -315,7 +313,7 @@
             </div>
           </div>
           <!-- Aluminium -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll reveal-delay-2">
             <div class="material-card">
               <img src="../assets/images/hero_home1.png" alt="Anodized Aluminium Sample">
               <h3 class="h4">Anodized Aluminium</h3>
@@ -323,7 +321,7 @@
             </div>
           </div>
           <!-- Glass -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll">
             <div class="material-card">
               <img src="../assets/images/hero_home2.png" alt="Tempered Glass Sample">
               <h3 class="h4">Tempered Glass</h3>
@@ -331,7 +329,7 @@
             </div>
           </div>
           <!-- Wood Finish -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll reveal-delay-1">
             <div class="material-card">
               <img src="../assets/images/about_studio.png" alt="Premium Wood Finish Signage">
               <h3 class="h4">Wood Finish</h3>
@@ -339,7 +337,7 @@
             </div>
           </div>
           <!-- LED Technology -->
-          <div class="col-md-4">
+          <div class="col-md-4 reveal-on-scroll reveal-delay-2">
             <div class="material-card">
               <img src="../assets/images/portfolio_sign.png" alt="LED Technology Integration">
               <h3 class="h4">LED Technology</h3>
@@ -350,78 +348,10 @@
       </div>
     </section>
 
-    <!-- Section 5: Portfolio Showcase -->
-    <section class="section-padding bg-white">
-      <div class="container">
-        <div class="row mb-5 justify-content-between align-items-end">
-          <div class="col-md-6">
-            <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Featured Works</span>
-            <h2>Portfolio Showcase</h2>
-          </div>
-          <div class="col-md-6">
-            <!-- Filter buttons -->
-            <div class="portfolio-filters justify-content-md-end mb-0">
-              <button class="filter-btn active" data-filter="all">All Projects</button>
-              <button class="filter-btn" data-filter="retail">Retail</button>
-              <button class="filter-btn" data-filter="corporate">Corporate</button>
-              <button class="filter-btn" data-filter="hospitality">Hospitality</button>
-              <button class="filter-btn" data-filter="event">Events</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="portfolio-grid row g-4">
-          <!-- Retail Item -->
-          <div class="col-md-6 portfolio-item-col" data-category="retail">
-            <div class="portfolio-item">
-              <img src="../assets/images/portfolio_sign.png" alt="High End Storefront Sign Project">
-              <div class="portfolio-info">
-                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Retail</span>
-                <h3>Aura Boutique</h3>
-                <p>Brushed brass dimensional lettering with halo backlighting.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Corporate Item -->
-          <div class="col-md-6 portfolio-item-col" data-category="corporate">
-            <div class="portfolio-item">
-              <img src="../assets/images/hero_home1.png" alt="Corporate Lobby Wayfinding Project">
-              <div class="portfolio-info">
-                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Corporate</span>
-                <h3>Nova Corp Headquarters</h3>
-                <p>Acrylic reception signs and glass spatial mapping directories.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Hospitality Item -->
-          <div class="col-md-6 portfolio-item-col" data-category="hospitality">
-            <div class="portfolio-item">
-              <img src="../assets/images/hero_home2.png" alt="Luxury Hotel Signage Project">
-              <div class="portfolio-info">
-                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Hospitality</span>
-                <h3>Luxe Hotel & Spa</h3>
-                <p>Minimalist wayfinding and elevator indicators in stone finish.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Event Item -->
-          <div class="col-md-6 portfolio-item-col" data-category="event">
-            <div class="portfolio-item">
-              <img src="../assets/images/about_studio.png" alt="Exhibition Hall Wayfinding System">
-              <div class="portfolio-info">
-                <span class="text-uppercase text-secondary fw-semibold mb-1 d-block" style="font-size: 0.8rem; color: var(--secondary-color);">Event</span>
-                <h3>Design Expo 2026</h3>
-                <p>Modular architectural towers and graphical navigation boards.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Section 6: CTA Section -->
-    <section class="section-padding bg-light position-relative">
-      <div class="container text-center">
+    <section class="section-padding bg-light position-relative overflow-hidden">
+      <div class="container text-center reveal-on-scroll">
         <div class="row justify-content-center">
           <div class="col-lg-8">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Let's Collaborate</span>
@@ -443,7 +373,7 @@
       <div class="row g-5">
         <!-- Logo & Description -->
         <div class="col-lg-4">
-          <h4 class="text-white mb-4">SIGNOVA<span>.</span></h4>
+          <h4 class="text-white mb-4"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h4>
           <p class="mb-4">
             High-end sign manufacturing and architectural wayfinding studio. Shaping corporate spaces with structural typography and clean material selections.
           </p>
@@ -451,15 +381,14 @@
             <a href="#" class="text-white-50 hover-text-primary" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
             <a href="#" class="text-white-50 hover-text-primary" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
             <a href="#" class="text-white-50 hover-text-primary" aria-label="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
-            <a href="#" class="text-white-50 hover-text-primary" aria-label="Pinterest"><i class="bi bi-pinterest fs-5"></i></a>
           </div>
         </div>
         <!-- Quick Links -->
         <div class="col-sm-6 col-lg-2">
           <h5>Menu</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="home-1.html">Home 1 (Classic)</a></li>
-            <li class="footer-link-item"><a href="home-2.html">Home 2 (Creative)</a></li>
+            <li class="footer-link-item"><a href="home-1.html">Home 1</a></li>
+            <li class="footer-link-item"><a href="home-2.html">Home 2</a></li>
             <li class="footer-link-item"><a href="services.html">Services</a></li>
             <li class="footer-link-item"><a href="about.html">About</a></li>
             <li class="footer-link-item"><a href="portfolio.html">Portfolio</a></li>
@@ -469,7 +398,6 @@
         <div class="col-sm-6 col-lg-2">
           <h5>Resources</h5>
           <ul class="footer-links">
-            <li class="footer-link-item"><a href="blog.html">Blog</a></li>
             <li class="footer-link-item"><a href="contact.html">Contact</a></li>
             <li class="footer-link-item"><a href="coming-soon.html">Coming Soon</a></li>
             <li class="footer-link-item"><a href="404.html">404 Error</a></li>
