@@ -388,7 +388,7 @@ function initScrollReveal() {
  */
 function initActiveNav() {
   const currentPath = window.location.pathname;
-  const currentFile = currentPath.split('/').pop() || 'home-1.html';
+  const currentFile = currentPath.split('/').pop() || 'index.html';
 
   // Remove existing active classes
   document.querySelectorAll('.nav-link-custom, .dropdown-item').forEach(link => {
