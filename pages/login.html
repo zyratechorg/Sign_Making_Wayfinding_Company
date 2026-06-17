@@ -75,10 +75,7 @@
         </div>
 
         <div class="form-group-premium">
-          <div class="d-flex justify-content-between mb-1">
-            <label for="loginPassword" class="form-label-premium mb-0">Password</label>
-            <a href="coming-soon.html" class="text-secondary small text-decoration-none" style="color: var(--secondary-color) !important;">Forgot Password?</a>
-          </div>
+          <label for="loginPassword" class="form-label-premium mb-1">Password</label>
           <div class="password-toggle-wrapper">
             <input type="password" id="loginPassword" class="form-control-premium" required>
             <button type="button" class="password-toggle-btn" aria-label="Toggle password visibility">
@@ -88,15 +85,18 @@
           <span class="form-error-msg">Please enter your password.</span>
         </div>
 
-        <div class="form-check mb-4 mt-2">
-          <input type="checkbox" class="form-check-input border-secondary rounded-0" id="rememberMe">
-          <label class="form-check-label text-muted small" for="rememberMe">Remember me on this browser</label>
+        <div class="d-flex justify-content-between align-items-center mb-4 mt-2 text-nowrap">
+          <div class="form-check m-0">
+            <input type="checkbox" class="form-check-input border-secondary rounded-0 mt-1" id="rememberMe" style="cursor: pointer;">
+            <label class="form-check-label text-muted small auth-link" for="rememberMe" style="cursor: pointer; transition: var(--transition-smooth);">Remember me</label>
+          </div>
+          <a href="coming-soon.html" class="text-secondary small text-decoration-none auth-link" style="color: var(--secondary-color) !important; transition: var(--transition-smooth);">Forgot Password?</a>
         </div>
 
         <button type="submit" class="btn-premium btn-premium-primary w-100 py-3 mb-4">Sign In</button>
 
         <div class="text-center text-muted small">
-          Don't have an account? <a href="register.html" class="text-secondary text-decoration-none fw-medium" style="color: var(--secondary-color) !important;">Create an account</a>
+          Don't have an account? <a href="register.html" class="text-secondary text-decoration-none fw-medium auth-link" style="color: var(--secondary-color) !important;">Create an account</a>
         </div>
       </form>
     </div>

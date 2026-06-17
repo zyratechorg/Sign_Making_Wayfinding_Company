@@ -69,10 +69,10 @@
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link-custom" href="pages/services.html">Services</a>
+              <a class="nav-link-custom" href="pages/about.html">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link-custom" href="pages/about.html">About</a>
+              <a class="nav-link-custom" href="pages/services.html">Services</a>
             </li>
             <li class="nav-item">
               <a class="nav-link-custom" href="pages/portfolio.html">Portfolio</a>
@@ -115,22 +115,23 @@
   <!-- Mobile Offcanvas Navigation Menu -->
   <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
     <div class="offcanvas-header border-bottom border-light">
-      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h5>
+      <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel"></h5>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav gap-3 mb-4">
-        <li class="nav-item">
-          <a class="nav-link-custom d-block py-2 active" href="index.html">Home 1</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="pages/home-2.html">Home 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link-custom d-block py-2" href="pages/services.html">Services</a>
+        <li class="nav-item dropdown">
+          <a class="nav-link-custom dropdown-toggle d-flex justify-content-between align-items-center py-2 active" href="#" id="homeDropdownMobile" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+          <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdownMobile">
+            <li><a class="dropdown-item py-2 px-3 fw-medium" href="index.html">Home 1</a></li>
+            <li><a class="dropdown-item py-2 px-3 fw-medium" href="pages/home-2.html">Home 2</a></li>
+          </ul>
         </li>
         <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="pages/about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link-custom d-block py-2" href="pages/services.html">Services</a>
         </li>
         <li class="nav-item">
           <a class="nav-link-custom d-block py-2" href="pages/portfolio.html">Portfolio</a>
@@ -153,13 +154,13 @@
     <section class="section-padding bg-white overflow-hidden position-relative">
       <div class="container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-6 reveal-on-scroll">
+          <div class="col-lg-6 reveal-on-scroll text-center text-lg-start">
             <span class="text-uppercase tracking-wider fw-medium mb-3 d-block text-secondary" style="letter-spacing: 0.1em; color: var(--secondary-color);">Architectural Signage Studio</span>
-            <h1 class="mb-4">Crafting Signage That Defines Every Space</h1>
+            <h1 class="mb-4" style="font-size: clamp(1.75rem, 5vw, 3rem); line-height: 1.2;">Crafting Signage That Defines Every Space</h1>
             <p class="body-text mb-5 pe-lg-5">
               Premium signage and wayfinding solutions designed with precision materials, creative thinking, and exceptional craftsmanship.
             </p>
-            <div class="d-flex flex-wrap gap-3">
+            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start hero-buttons">
               <a href="pages/contact.html" class="btn-premium btn-premium-accent">Request A Quote <i class="bi bi-arrow-right"></i></a>
               <a href="pages/portfolio.html" class="btn-premium btn-premium-secondary">View Portfolio</a>
             </div>
@@ -230,13 +231,13 @@
     <section class="section-padding bg-white">
       <div class="container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-5 reveal-on-scroll">
+          <div class="col-lg-5 reveal-on-scroll text-center text-lg-start">
             <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Core Capability</span>
             <h2 class="mb-4">Our Solutions</h2>
             <p class="body-text mb-4">
               We design, plan, and fabricate complex architectural sign installations. From high-tech light-emitting boards to hand-finished wood plaques, we shape brand identities in spatial dimensions.
             </p>
-            <ul class="list-unstyled mb-5 d-flex flex-column gap-3">
+            <ul class="list-unstyled mb-5 d-flex flex-column gap-3 text-start">
               <li class="d-flex align-items-start gap-2">
                 <i class="bi bi-check-circle text-secondary fs-5" style="color: var(--secondary-color);"></i>
                 <span class="fw-medium">Strict material selection for extreme durability</span>
@@ -250,7 +251,9 @@
                 <span class="fw-medium">Turnkey installation and spatial audits</span>
               </li>
             </ul>
-            <a href="pages/services.html" class="btn-premium btn-premium-primary">View All Services</a>
+            <div class="d-flex justify-content-center justify-content-lg-start">
+              <a href="pages/services.html" class="btn-premium btn-premium-primary">View All Services</a>
+            </div>
           </div>
           <div class="col-lg-7">
             <div class="row g-4">
@@ -296,7 +299,7 @@
         </div>
         <div class="row g-4">
           <!-- Acrylic -->
-          <div class="col-md-4 reveal-on-scroll">
+          <div class="col-6 col-lg-4 reveal-on-scroll">
             <div class="material-card">
               <!-- Overlay images -->
               <img src="assets/images/portfolio_sign.png" alt="Frosted Acrylic Material Sample">
@@ -305,7 +308,7 @@
             </div>
           </div>
           <!-- Stainless Steel -->
-          <div class="col-md-4 reveal-on-scroll reveal-delay-1">
+          <div class="col-6 col-lg-4 reveal-on-scroll reveal-delay-1">
             <div class="material-card">
               <img src="assets/images/about_studio.png" alt="Stainless Steel Material Sample">
               <h3 class="h4">Stainless Steel</h3>
@@ -313,7 +316,7 @@
             </div>
           </div>
           <!-- Aluminium -->
-          <div class="col-md-4 reveal-on-scroll reveal-delay-2">
+          <div class="col-6 col-lg-4 reveal-on-scroll reveal-delay-2">
             <div class="material-card">
               <img src="assets/images/hero_home1.png" alt="Anodized Aluminium Sample">
               <h3 class="h4">Anodized Aluminium</h3>
@@ -321,7 +324,7 @@
             </div>
           </div>
           <!-- Glass -->
-          <div class="col-md-4 reveal-on-scroll">
+          <div class="col-6 col-lg-4 reveal-on-scroll">
             <div class="material-card">
               <img src="assets/images/hero_home2.png" alt="Tempered Glass Sample">
               <h3 class="h4">Tempered Glass</h3>
@@ -329,7 +332,7 @@
             </div>
           </div>
           <!-- Wood Finish -->
-          <div class="col-md-4 reveal-on-scroll reveal-delay-1">
+          <div class="col-6 col-lg-4 reveal-on-scroll reveal-delay-1">
             <div class="material-card">
               <img src="assets/images/about_studio.png" alt="Premium Wood Finish Signage">
               <h3 class="h4">Wood Finish</h3>
@@ -337,7 +340,7 @@
             </div>
           </div>
           <!-- LED Technology -->
-          <div class="col-md-4 reveal-on-scroll reveal-delay-2">
+          <div class="col-6 col-lg-4 reveal-on-scroll reveal-delay-2">
             <div class="material-card">
               <img src="assets/images/portfolio_sign.png" alt="LED Technology Integration">
               <h3 class="h4">LED Technology</h3>
@@ -399,8 +402,6 @@
           <h5>Resources</h5>
           <ul class="footer-links">
             <li class="footer-link-item"><a href="pages/contact.html">Contact</a></li>
-            <li class="footer-link-item"><a href="pages/coming-soon.html">Coming Soon</a></li>
-            <li class="footer-link-item"><a href="pages/404.html">404 Error</a></li>
           </ul>
         </div>
         <!-- Newsletter -->

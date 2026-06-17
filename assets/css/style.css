@@ -64,6 +64,11 @@
   padding: 0;
 }
 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
 body {
   font-family: 'Inter', sans-serif;
   font-size: var(--body-fs);
@@ -72,7 +77,6 @@ body {
   background-color: var(--bg-color);
   color: var(--text-color);
   transition: var(--transition-smooth);
-  overflow-x: hidden;
 }
 
 /* Typography Overrides */
@@ -184,13 +188,17 @@ select:focus-visible {
 
 /* Premium Header / Navigation */
 .navbar-custom {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
   background-color: var(--glass-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--glass-border);
   transition: var(--transition-smooth);
   padding: 1.5rem 0;
-  z-index: 1000;
+  z-index: 1030 !important;
 }
 
 .navbar-custom.scrolled {
@@ -225,7 +233,7 @@ select:focus-visible {
   transition: var(--transition-smooth);
 }
 
-.nav-link-custom::after {
+.nav-link-custom::before {
   content: '';
   position: absolute;
   bottom: -2px;
@@ -242,8 +250,8 @@ select:focus-visible {
   color: var(--secondary-color);
 }
 
-.nav-link-custom:hover::after,
-.nav-link-custom.active::after {
+.nav-link-custom:hover::before,
+.nav-link-custom.active::before {
   width: 100%;
 }
 
@@ -262,7 +270,8 @@ select:focus-visible {
   transition: var(--transition-smooth);
 }
 
-.dropdown:hover .dropdown-menu {
+.dropdown:hover .dropdown-menu,
+.dropdown-menu.show {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
@@ -608,10 +617,28 @@ select:focus-visible {
   color: rgba(255, 255, 255, 0.7);
   text-decoration: none;
   transition: var(--transition-smooth);
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.footer-bottom a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--secondary-color);
+  transition: var(--transition-smooth);
 }
 
 .footer-bottom a:hover {
   color: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+.footer-bottom a:hover::after {
+  width: 100%;
 }
 
 /* Back-To-Top Button */
@@ -922,7 +949,7 @@ select:focus-visible {
   left: 0;
   right: 0;
   padding: 2.5rem 2rem;
-  background: linear-gradient(180deg, rgba(11, 31, 58, 0) 0%, rgba(11, 31, 58, 0.98) 100%);
+  background: linear-gradient(180deg, rgba(5, 8, 12, 0.5) 0%, rgba(5, 8, 12, 0.85) 40%, rgba(11, 31, 58, 0.98) 100%);
   color: #fff;
   transform: translateY(20px);
   opacity: 0;
@@ -949,13 +976,22 @@ select:focus-visible {
   margin-bottom: 0.5rem;
   transform: translateY(0);
   transition: var(--transition-smooth);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.portfolio-info span {
+  color: #ffffff !important;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+  transform: translateY(0);
+  transition: var(--transition-smooth);
 }
 
 .portfolio-info p {
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.95);
   margin-bottom: 0;
   transform: translateY(0);
   transition: var(--transition-smooth);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
 .portfolio-item:hover h3 {
@@ -1057,9 +1093,56 @@ select:focus-visible {
   color: var(--text-color) !important;
 }
 
+.offcanvas-custom ul.navbar-nav,
+.offcanvas-custom ul.navbar-nav li.nav-item {
+  list-style: none !important;
+  list-style-type: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
 .offcanvas-custom .nav-link-custom {
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--text-color);
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 3px solid transparent;
+  transition: var(--transition-smooth);
+  text-decoration: none;
+  position: relative;
+}
+
+.offcanvas-custom .nav-link-custom::before {
+  display: none !important; /* Hide global bottom underline in mobile menu */
+}
+
+.offcanvas-custom .nav-link-custom.active,
+.offcanvas-custom .nav-link-custom:hover {
+  color: var(--secondary-color);
+  border-left-color: var(--secondary-color);
+  padding-left: 1.25rem;
+}
+
+.offcanvas-custom .dropdown-menu {
+  position: static !important;
+  float: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background-color: transparent !important;
+  padding-left: 1rem !important;
+  transform: none !important;
+  transition: none !important;
+  display: none;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.offcanvas-custom .dropdown-menu.show {
+  display: block !important;
 }
 
 /* Coming soon special branding */
@@ -1097,3 +1180,60 @@ select:focus-visible {
   color: #ffffff !important;
 }
 
+/* Hero buttons responsive alignment & uniform sizing */
+@media (max-width: 575.98px) {
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .hero-buttons .btn-premium {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .hero-buttons .btn-premium {
+    min-width: 220px;
+  }
+}
+
+.auth-link:hover {
+  text-decoration: underline !important;
+  opacity: 0.8;
+}
+
+/* Responsive adjustments for mid-size desktop views (e.g. 1024px) to prevent navbar squishing */
+@media (min-width: 992px) and (max-width: 1200px) {
+  .navbar-custom .container {
+    max-width: 100% !important;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+  
+  .navbar-brand-custom {
+    font-size: 1.25rem !important;
+  }
+  
+  .navbar-custom .navbar-nav {
+    gap: 1rem !important; /* reduce gap between nav links */
+  }
+
+  .navbar-custom .nav-link-custom {
+    font-size: 0.95rem !important; /* slightly smaller nav links */
+  }
+
+  .navbar-custom .d-none.d-lg-flex {
+    gap: 0.5rem !important; /* reduce gap between button group elements */
+  }
+
+  .navbar-custom .btn-premium {
+    padding: 0.5rem 1rem !important; /* fit on single line, prevent "Get Quote" wrapping */
+    font-size: 0.85rem !important;
+  }
+
+  .navbar-custom .controls-container {
+    gap: 0.5rem !important;
+  }
+}

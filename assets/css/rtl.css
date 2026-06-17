@@ -56,3 +56,31 @@
   right: 50%;
   transform: translateX(50%);
 }
+
+/* Offcanvas RTL adjustments */
+[dir="rtl"] .offcanvas-custom .nav-link-custom {
+  border-left: none;
+  border-right: 3px solid transparent;
+}
+
+[dir="rtl"] .offcanvas-custom .nav-link-custom.active,
+[dir="rtl"] .offcanvas-custom .nav-link-custom:hover {
+  border-right-color: var(--secondary-color);
+  padding-right: 1.25rem;
+  padding-left: 1rem;
+}
+
+[dir="rtl"] .offcanvas-custom .dropdown-menu {
+  padding-left: 0 !important;
+  padding-right: 1rem !important;
+}
+
+/* Ensure hero sections on pages remain LTR in RTL mode to display English text correctly */
+[dir="rtl"] .hero-section,
+[dir="rtl"] .hero-section h1,
+[dir="rtl"] .hero-section p,
+[dir="rtl"] .hero-section span {
+  direction: ltr !important;
+}
+
+

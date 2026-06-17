@@ -109,10 +109,17 @@
           <span class="form-error-msg">Passwords must match.</span>
         </div>
 
-        <button type="submit" class="btn-premium btn-premium-primary w-100 py-3 mb-4 mt-3">Register</button>
+        <div class="form-check mb-4 mt-3 text-nowrap">
+          <input type="checkbox" class="form-check-input border-secondary rounded-0 mt-1" id="agreeTerms" required style="cursor: pointer;">
+          <label class="form-check-label text-muted small" for="agreeTerms" style="cursor: pointer;">
+            I agree to the <a href="coming-soon.html" class="text-secondary text-decoration-none auth-link" style="color: var(--secondary-color) !important; transition: var(--transition-smooth);">Terms and Conditions</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-premium btn-premium-primary w-100 py-3 mb-4">Register</button>
 
         <div class="text-center text-muted small">
-          Already have an account? <a href="login.html" class="text-secondary text-decoration-none fw-medium" style="color: var(--secondary-color) !important;">Sign In</a>
+          Already have an account? <a href="login.html" class="text-secondary text-decoration-none fw-medium auth-link" style="color: var(--secondary-color) !important;">Sign In</a>
         </div>
       </form>
     </div>
