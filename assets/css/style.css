@@ -878,6 +878,12 @@ select:focus-visible {
   border-radius: 12px; /* modern rounded card */
 }
 
+@media (max-width: 575.98px) {
+  .auth-card {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
 .password-toggle-wrapper {
   position: relative;
 }
@@ -1181,6 +1187,11 @@ select:focus-visible {
 }
 
 /* Hero buttons responsive alignment & uniform sizing */
+.hero-buttons .btn-premium {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 @media (max-width: 575.98px) {
   .hero-buttons {
     flex-direction: column;
