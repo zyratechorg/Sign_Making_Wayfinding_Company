@@ -351,6 +351,35 @@ select:focus-visible {
   box-shadow: 0 4px 12px rgba(200, 121, 65, 0.08);
 }
 
+.btn-premium-outline-white {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+}
+
+.btn-premium-outline-white:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: var(--primary-color) !important;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.25);
+}
+
+.btn-premium-black {
+  background-color: #000000;
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.btn-premium-black:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #000000 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+}
+
 .btn-premium-accent {
   background: var(--accent-gradient);
   color: #ffffff;
