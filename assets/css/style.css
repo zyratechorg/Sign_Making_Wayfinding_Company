@@ -888,13 +888,18 @@ select:focus-visible {
   justify-content: center;
   background-color: var(--section-bg);
   position: relative;
-  padding: 2rem 1rem;
+  padding: 3.5rem 1rem;
 }
 
 .auth-header-controls {
   position: absolute;
-  top: 20px;
+  top: 12px;
   right: 20px;
+  z-index: 10;
+}
+
+.auth-header-controls .control-btn {
+  background-color: var(--bg-color);
 }
 
 .auth-card {
