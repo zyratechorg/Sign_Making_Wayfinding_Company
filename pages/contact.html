@@ -1,29 +1,177 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light" dir="ltr">
+
 <head>
+  <!-- Favicon -->
+  <link class="favicon-link" rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us | Signova Studio</title>
-  <meta name="description" content="Get in touch with our design engineers. Submit blueprints and spatial specifications for a professional signage project quote.">
+  <meta name="description"
+    content="Get in touch with our design engineers. Submit blueprints and spatial specifications for a professional signage project quote.">
 
   <!-- SEO & Schema Markup -->
   <link rel="canonical" href="https://signovastudio.com/pages/contact.html">
 
   <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-style">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    id="bootstrap-style">
   <!-- Bootstrap Icons -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  
+
   <!-- Custom Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/dark-mode.css">
   <link rel="stylesheet" href="../assets/css/rtl.css">
-  
+
   <!-- Main Script -->
   <script src="../assets/js/main.js" defer></script>
   <!-- Bootstrap Bundle JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <!-- Page Specific Custom Styles -->
+  <style>
+    .contact-info-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--secondary-color) !important;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-social:hover {
+      background-color: var(--secondary-color) !important;
+      color: #fff !important;
+      border-color: var(--secondary-color) !important;
+      transform: translateY(-2px);
+    }
+
+    /* Contact Form Height matching */
+    .contact-form-card {
+      padding: 2.25rem !important;
+    }
+
+    .contact-form-card .form-control-premium {
+      padding: 0.8rem 1.25rem !important;
+    }
+
+    .contact-form-card .form-group-premium {
+      margin-bottom: 1.15rem !important;
+    }
+
+    .contact-form-card .mb-4 {
+      margin-bottom: 1.25rem !important;
+    }
+
+    /* RTL overrides in contact */
+    [dir="rtl"] .contact-info-card {
+      text-align: right;
+    }
+
+    /* Dark mode overrides */
+    [data-theme="dark"] .contact-header-section {
+      background-color: #0c1524 !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    [data-theme="dark"] .contact-info-card {
+      background-color: rgba(255, 255, 255, 0.03) !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    [data-theme="dark"] .contact-card-icon {
+      background-color: rgba(200, 121, 65, 0.2) !important;
+    }
+
+    [data-theme="dark"] .btn-social {
+      background-color: rgba(255, 255, 255, 0.03) !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+      color: rgba(255, 255, 255, 0.8) !important;
+    }
+
+    /* FAQ Custom Styles */
+    .faq-section {
+      background-color: var(--section-bg);
+      border-top: 1px solid var(--border-color);
+      padding: 80px 0;
+    }
+
+    .faq-card {
+      border: 1px solid var(--border-color);
+      background-color: var(--card-bg);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      transition: var(--transition-smooth);
+      overflow: hidden;
+    }
+
+    .faq-card:hover {
+      border-color: var(--secondary-color);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-trigger {
+      padding: 1.25rem 1.5rem;
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      color: var(--primary-color);
+      font-size: 1.05rem;
+      transition: var(--transition-smooth);
+    }
+
+    [dir="rtl"] .faq-trigger {
+      text-align: right;
+    }
+
+    .faq-trigger::after {
+      content: '\F282';
+      /* Bootstrap bi-chevron-down */
+      font-family: 'bootstrap-icons';
+      font-size: 0.9rem;
+      transition: transform 0.3s ease;
+      color: var(--text-muted);
+    }
+
+    .faq-trigger:not(.collapsed) {
+      color: var(--secondary-color);
+    }
+
+    .faq-trigger:not(.collapsed)::after {
+      transform: rotate(180deg);
+      color: var(--secondary-color);
+    }
+
+    .faq-content {
+      padding: 0 1.5rem 1.5rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* Dark mode overrides for FAQ */
+    [data-theme="dark"] .faq-section {
+      background-color: #0c1524 !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    [data-theme="dark"] .faq-card {
+      background-color: rgba(255, 255, 255, 0.03) !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+    }
+
+    [data-theme="dark"] .faq-trigger {
+      color: rgba(255, 255, 255, 0.95) !important;
+    }
+
+    [data-theme="dark"] .faq-trigger:not(.collapsed) {
+      color: var(--secondary-color) !important;
+    }
+  </style>
 </head>
+
 <body>
 
   <!-- Skip to Content Link -->
@@ -35,14 +183,39 @@
       <div class="container">
         <!-- Logo -->
         <a class="navbar-brand-custom" href="../index.html">
-          <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA
+          <svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F5A87B" />
+                <stop offset="50%" stop-color="#C87941" />
+                <stop offset="100%" stop-color="#884218" />
+              </linearGradient>
+              <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+                <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3" />
+              </linearGradient>
+            </defs>
+            <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04" />
+            <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5" />
+            <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3" />
+            <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5"
+              stroke-linejoin="round" />
+            <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15" />
+            <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)" />
+            <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85" />
+            <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85" />
+            <circle cx="16" cy="9" r="1" fill="#FFFFFF" />
+            <circle cx="16" cy="16" r="1" fill="#FFFFFF" />
+            <circle cx="16" cy="23" r="1" fill="#FFFFFF" />
+          </svg>SIGNOVA
         </a>
 
         <!-- Right Side: Controls and Desktop Menu -->
         <div class="collapse navbar-collapse justify-content-center" id="desktopNavbar">
           <ul class="navbar-nav gap-4">
             <li class="nav-item dropdown">
-              <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <a class="nav-link-custom dropdown-toggle" href="#" id="homeDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
                 Home
               </a>
               <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdown">
@@ -86,7 +259,8 @@
           <button class="control-btn rtl-toggle d-lg-none" aria-label="Toggle RTL">
             RTL
           </button>
-          <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+          <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
             <i class="bi bi-list fs-2 text-dark"></i>
           </button>
         </div>
@@ -103,7 +277,8 @@
     <div class="offcanvas-body">
       <ul class="navbar-nav gap-3 mb-4">
         <li class="nav-item dropdown">
-          <a class="nav-link-custom dropdown-toggle d-flex justify-content-between align-items-center py-2" href="#" id="homeDropdownMobile" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+          <a class="nav-link-custom dropdown-toggle d-flex justify-content-between align-items-center py-2" href="#"
+            id="homeDropdownMobile" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
           <ul class="dropdown-menu border-0 shadow-sm rounded-0 bg-light" aria-labelledby="homeDropdownMobile">
             <li><a class="dropdown-item py-2 px-3 fw-medium" href="../index.html">Home 1</a></li>
             <li><a class="dropdown-item py-2 px-3 fw-medium" href="home-2.html">Home 2</a></li>
@@ -131,114 +306,179 @@
 
   <main id="main-content" style="margin-top: 85px;">
 
-    <!-- Contact Hero -->
-    <section class="hero-section section-padding position-relative text-center text-white overflow-hidden" dir="ltr" style="padding-top: 100px; padding-bottom: 100px;">
-      <!-- Background Image with Overlay -->
-      <div class="position-absolute top-0 start-0 w-100 h-100" style="z-index: -2;">
-        <img src="../assets/images/contact_hero.png" alt="Signage workspace blueprint and tools" class="w-100 h-100" style="object-fit: cover;">
-      </div>
-      <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark" style="z-index: -1; opacity: 0.65;"></div>
-
-      <div class="container" style="z-index: 1;">
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Connect</span>
-            <h1 class="text-white mb-4" style="font-size: clamp(1.75rem, 5vw, 3rem); line-height: 1.2;">Let's Define Your Space</h1>
-            <p class="body-text text-white-50 fs-5 mb-0 px-lg-4">
-              Connect with our signage design engineers to discuss blueprints, material tolerances, and structural anchors.
+    <!-- Contact Page Header -->
+    <section class="contact-header-section position-relative bg-light"
+      style="padding: 100px 0 60px 0; border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <div class="row justify-content-between align-items-end">
+          <div class="col-lg-7">
+            <span class="text-uppercase tracking-wider fw-medium mb-3 d-block"
+              style="letter-spacing: 0.15em; color: var(--secondary-color);">Get In Touch</span>
+            <h1 class="mb-3"
+              style="font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; font-weight: 700; color: var(--primary-color);">
+              Let's Define Your Space.</h1>
+            <p class="body-text fs-5 mb-0" style="max-width: 600px; color: var(--text-muted);">
+              Connect with our signage design engineers to discuss blueprints, material tolerances, and structural
+              anchors.
             </p>
+          </div>
+          <div class="col-lg-4 mt-4 mt-lg-0">
+            <div class="d-flex align-items-center gap-3">
+              <div class="accent-line" style="width: 60px; height: 2px; background-color: var(--secondary-color);">
+              </div>
+              <span class="text-uppercase fw-semibold"
+                style="font-size: 0.85rem; letter-spacing: 0.1em; color: var(--text-color);">Response time: &lt; 24
+                Hours</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Map & Form Section -->
-    <section class="section-padding bg-white">
+    <section class="section-padding bg-white" style="padding: 80px 0;">
       <div class="container">
-        <div class="row g-5 align-items-center">
+        <div class="row g-5">
           <!-- Contact Details / Info -->
           <div class="col-lg-5">
-            <div class="pe-lg-4 text-center">
-              <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Studio Desk</span>
-              <h2 class="mb-4">Office & Studio Locations</h2>
+            <div class="pe-lg-5">
+              <span class="text-uppercase tracking-wider fw-medium mb-2 d-block"
+                style="letter-spacing: 0.1em; color: var(--secondary-color);">Studio Desk</span>
+              <h2 class="mb-4" style="font-weight: 600; color: var(--primary-color);">Office &amp; Studio Locations</h2>
               <p class="body-text mb-5">
                 We design and engineer signs from our headquarters, shipping and mounting custom systems globally.
               </p>
 
-              <div class="d-flex flex-column gap-4 mb-5 align-items-center">
-                <div class="d-flex flex-column align-items-center text-center gap-2">
-                  <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-geo-alt"></i></div>
+              <div class="d-flex flex-column gap-4 mb-5">
+                <!-- Contact Card 1 -->
+                <div class="contact-info-card d-flex align-items-start gap-3 p-4 rounded-3"
+                  style="background-color: var(--section-bg); border: 1px solid var(--border-color); transition: var(--transition-smooth);">
+                  <div class="contact-card-icon d-flex align-items-center justify-content-center rounded-circle"
+                    style="width: 48px; height: 48px; background-color: rgba(200, 121, 65, 0.1); color: var(--secondary-color); font-size: 1.25rem; flex-shrink: 0;">
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
                   <div>
-                    <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Studio Headquarters</h4>
-                    <p class="body-text small mb-0">88 Design Boulevard, Suite 200, Metropolis NY 10001</p>
+                    <h4 class="h6 mb-1 text-uppercase fw-bold"
+                      style="color: var(--primary-color); letter-spacing: 0.05em; font-size: 0.85rem;">Studio
+                      Headquarters</h4>
+                    <p class="body-text mb-0" style="font-size: 0.95rem;">88 Design Boulevard, Suite 200, Metropolis NY
+                      10001</p>
                   </div>
                 </div>
-                <div class="d-flex flex-column align-items-center text-center gap-2">
-                  <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-telephone"></i></div>
-                  <div>
-                    <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Inquiry Desk</h4>
-                    <p class="body-text small mb-0">+1 (800) 555-7446 &bull; Monday to Friday, 9am - 6pm EST</p>
-                  </div>
-                </div>
-                <div class="d-flex flex-column align-items-center text-center gap-2">
-                  <div class="card-icon m-0" style="width: 45px; height: 45px; flex-shrink: 0;"><i class="bi bi-envelope"></i></div>
-                  <div>
-                    <h4 class="h6 mb-1 text-uppercase text-secondary" style="color: var(--secondary-color) !important;">Email Desk</h4>
-                    <p class="body-text small mb-0">design@signovastudio.com &bull; engineering@signovastudio.com</p>
-                  </div>
-                </div>
-                <!-- Social Media Icons -->
-                <div class="d-flex gap-3 justify-content-center mt-2">
-                  <a href="#" class="control-btn text-decoration-none" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                  <a href="#" class="control-btn text-decoration-none" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                  <a href="#" class="control-btn text-decoration-none" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                </div>
-              </div>
 
-              <!-- Interactive Google Map -->
-              <div class="border border-light p-1 mx-auto" style="background-color: var(--bg-color); height: 250px; border-radius: 8px; max-width: 400px; box-shadow: var(--shadow-sm);">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.2750379961603!2d-74.00424562424883!3d40.73061007138761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25990b2e88a09%3A0xe13c631ec19688df!2sWashington%20Square%20Park!5e0!3m2!1sen!2sus!4v1718621213456!5m2!1sen!2sus" class="w-100 h-100 border-0" style="border-radius: 6px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <!-- Contact Card 2 -->
+                <div class="contact-info-card d-flex align-items-start gap-3 p-4 rounded-3"
+                  style="background-color: var(--section-bg); border: 1px solid var(--border-color); transition: var(--transition-smooth);">
+                  <div class="contact-card-icon d-flex align-items-center justify-content-center rounded-circle"
+                    style="width: 48px; height: 48px; background-color: rgba(200, 121, 65, 0.1); color: var(--secondary-color); font-size: 1.25rem; flex-shrink: 0;">
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-1 text-uppercase fw-bold"
+                      style="color: var(--primary-color); letter-spacing: 0.05em; font-size: 0.85rem;">Inquiry Desk</h4>
+                    <p class="body-text mb-0" style="font-size: 0.95rem;">+1 (800) 555-7446</p>
+                    <small class="text-muted d-block mt-1">Monday to Friday, 9am - 6pm EST</small>
+                  </div>
+                </div>
+
+                <!-- Contact Card 3 -->
+                <div class="contact-info-card d-flex align-items-start gap-3 p-4 rounded-3"
+                  style="background-color: var(--section-bg); border: 1px solid var(--border-color); transition: var(--transition-smooth);">
+                  <div class="contact-card-icon d-flex align-items-center justify-content-center rounded-circle"
+                    style="width: 48px; height: 48px; background-color: rgba(200, 121, 65, 0.1); color: var(--secondary-color); font-size: 1.25rem; flex-shrink: 0;">
+                    <i class="bi bi-envelope"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-1 text-uppercase fw-bold"
+                      style="color: var(--primary-color); letter-spacing: 0.05em; font-size: 0.85rem;">Email Desk</h4>
+                    <p class="body-text mb-0" style="font-size: 0.95rem; word-break: break-all;">
+                      design@signovastudio.com</p>
+                    <p class="body-text mb-0" style="font-size: 0.95rem; word-break: break-all;">
+                      engineering@signovastudio.com</p>
+                  </div>
+                </div>
+
+                <!-- Follow Us Card -->
+                <div class="contact-info-card d-flex align-items-start gap-3 p-4 rounded-3"
+                  style="background-color: var(--section-bg); border: 1px solid var(--border-color); transition: var(--transition-smooth);">
+                  <div class="contact-card-icon d-flex align-items-center justify-content-center rounded-circle"
+                    style="width: 48px; height: 48px; background-color: rgba(200, 121, 65, 0.1); color: var(--secondary-color); font-size: 1.25rem; flex-shrink: 0;">
+                    <i class="bi bi-share"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-2 text-uppercase fw-bold"
+                      style="color: var(--primary-color); letter-spacing: 0.05em; font-size: 0.85rem;">Follow Us</h4>
+                    <div class="d-flex gap-2">
+                      <a href="#" class="btn-social d-flex align-items-center justify-content-center rounded-circle"
+                        aria-label="Facebook"
+                        style="width: 36px; height: 36px; background-color: var(--card-bg); color: var(--primary-color); border: 1px solid var(--border-color); transition: var(--transition-smooth); text-decoration: none;"><i
+                          class="bi bi-facebook"></i></a>
+                      <a href="#" class="btn-social d-flex align-items-center justify-content-center rounded-circle"
+                        aria-label="Instagram"
+                        style="width: 36px; height: 36px; background-color: var(--card-bg); color: var(--primary-color); border: 1px solid var(--border-color); transition: var(--transition-smooth); text-decoration: none;"><i
+                          class="bi bi-instagram"></i></a>
+                      <a href="#" class="btn-social d-flex align-items-center justify-content-center rounded-circle"
+                        aria-label="LinkedIn"
+                        style="width: 36px; height: 36px; background-color: var(--card-bg); color: var(--primary-color); border: 1px solid var(--border-color); transition: var(--transition-smooth); text-decoration: none;"><i
+                          class="bi bi-linkedin"></i></a>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
 
           <!-- Inquiry Form -->
           <div class="col-lg-7">
-            <div class="card-premium h-auto">
-              <div class="text-center mb-4">
-                <span class="text-uppercase tracking-wider fw-medium mb-2 d-block" style="letter-spacing: 0.1em; color: var(--secondary-color);">Quote Request</span>
-                <h2 class="h3 mb-0">Request a Design Proposal</h2>
+            <div class="card-premium contact-form-card h-auto rounded-4 shadow-lg border-0"
+              style="background-color: var(--card-bg); border: 1px solid var(--border-color) !important;">
+              <div class="mb-4">
+                <span class="text-uppercase tracking-wider fw-medium mb-2 d-block"
+                  style="letter-spacing: 0.1em; color: var(--secondary-color);">Quote Request</span>
+                <h2 class="h3 mb-2" style="color: var(--primary-color); font-weight: 600;">Request a Design Proposal
+                </h2>
+                <p class="body-text small">Fill out the form below and our engineering estimators will review your
+                  spatial specifications.</p>
               </div>
               <form class="validated-form" novalidate>
-                <div class="row">
-                  <div class="col-md-6 form-group-premium">
-                    <label for="contactName" class="form-label-premium">Full Name</label>
-                    <input type="text" id="contactName" class="form-control-premium" required>
+                <div class="row g-4">
+                  <div class="col-md-6 form-group-premium mb-0">
+                    <label for="contactName" class="form-label-premium text-muted small fw-semibold">Full Name</label>
+                    <input type="text" id="contactName" class="form-control-premium" placeholder="e.g. John Doe"
+                      required>
                     <span class="form-error-msg">Please enter your full name.</span>
                   </div>
-                  <div class="col-md-6 form-group-premium">
-                    <label for="contactEmail" class="form-label-premium">Email Address</label>
-                    <input type="email" id="contactEmail" class="form-control-premium" required>
+                  <div class="col-md-6 form-group-premium mb-0">
+                    <label for="contactEmail" class="form-label-premium text-muted small fw-semibold">Email
+                      Address</label>
+                    <input type="email" id="contactEmail" class="form-control-premium"
+                      placeholder="e.g. john@company.com" required>
                     <span class="form-error-msg">Please enter a valid email address.</span>
                   </div>
                 </div>
 
-                <div class="row">
-                  <div class="col-md-6 form-group-premium">
-                    <label for="contactPhone" class="form-label-premium">Phone Number</label>
-                    <input type="tel" id="contactPhone" class="form-control-premium" required>
+                <div class="row g-4 mt-1">
+                  <div class="col-md-6 form-group-premium mb-0">
+                    <label for="contactPhone" class="form-label-premium text-muted small fw-semibold">Phone
+                      Number</label>
+                    <input type="tel" id="contactPhone" class="form-control-premium"
+                      placeholder="e.g. +1 (555) 000-0000" required>
                     <span class="form-error-msg">Please enter your phone number.</span>
                   </div>
-                  <div class="col-md-6 form-group-premium">
-                    <label for="contactCompany" class="form-label-premium">Company Name</label>
-                    <input type="text" id="contactCompany" class="form-control-premium" required>
+                  <div class="col-md-6 form-group-premium mb-0">
+                    <label for="contactCompany" class="form-label-premium text-muted small fw-semibold">Company
+                      Name</label>
+                    <input type="text" id="contactCompany" class="form-control-premium"
+                      placeholder="e.g. Design Studio Inc." required>
                     <span class="form-error-msg">Please enter your company name.</span>
                   </div>
                 </div>
 
-                <div class="form-group-premium">
-                  <label for="contactProject" class="form-label-premium">Project Category</label>
-                  <select id="contactProject" class="form-control-premium" required>
+                <div class="form-group-premium mt-4 mb-4">
+                  <label for="contactProject" class="form-label-premium text-muted small fw-semibold">Project
+                    Category</label>
+                  <select id="contactProject" class="form-control-premium" required
+                    style="appearance: none; background-image: url('data:image/svg+xml;charset=utf-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 16 16\'%3E%3Cpath fill=\'none\' stroke=\'%23576980\' stroke-linecap=\'round\' stroke-linejoin=\'round\' stroke-width=\'2\' d=\'m2 5 6 6 6-6\'/%3E%3C/svg%3E'); background-repeat: no-repeat; background-position: right 1.35rem center; background-size: 16px 12px;">
                     <option value="" selected disabled>Select project scope...</option>
                     <option value="custom-manufacturing">Custom Sign Manufacturing</option>
                     <option value="wayfinding-design">Wayfinding Design Systems</option>
@@ -248,30 +488,120 @@
                   <span class="form-error-msg">Please select a project category.</span>
                 </div>
 
-                <div class="form-group-premium">
-                  <label for="contactMessage" class="form-label-premium">Project Specifications (Dimensions, Location, Material preference)</label>
-                  <textarea id="contactMessage" rows="5" class="form-control-premium" placeholder="Specify sizing, interior/exterior layout, wind loads, etc." required></textarea>
+                <div class="form-group-premium mb-4">
+                  <label for="contactMessage" class="form-label-premium text-muted small fw-semibold">Project
+                    Specifications (Dimensions, Location, Material preference)</label>
+                  <textarea id="contactMessage" rows="3" class="form-control-premium"
+                    placeholder="Specify sizing, interior/exterior layout, wind loads, etc." required></textarea>
                   <span class="form-error-msg">Please provide project details.</span>
                 </div>
 
-                <button type="submit" class="btn-premium btn-premium-accent w-100 py-3 mt-3">Submit Specifications <i class="bi bi-arrow-right"></i></button>
+                <button type="submit" class="btn-premium btn-premium-accent w-100 py-3">Submit Specifications <i
+                    class="bi bi-arrow-right ms-2"></i></button>
               </form>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+        <!-- FAQ Section -->
+        <section class="faq-section bg-light">
+          <div class="container" style="max-width: 900px;">
+            <div class="text-center mb-5">
+              <span class="text-uppercase tracking-wider fw-medium mb-2 d-block"
+                style="letter-spacing: 0.15em; color: var(--secondary-color);">FAQ</span>
+              <h2 class="mb-3" style="font-weight: 600; color: var(--primary-color);">Frequently Asked Questions</h2>
+              <p class="body-text mx-auto" style="max-width: 580px;">Everything you need to know about engineering
+                submittals, fabrication lead times, and site mounting.</p>
+            </div>
+
+            <div class="accordion" id="contactFAQ">
+              <!-- FAQ Card 1 -->
+              <div class="faq-card">
+                <button class="faq-trigger collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                  What details should I provide in my blueprint submission?
+                </button>
+                <div id="faqCollapse1" class="collapse" data-bs-parent="#contactFAQ">
+                  <div class="faq-content">
+                    Please include CAD vector drawings (.dwg, .dxf) or vector PDFs, wall composition specs, elevation
+                    mounting heights, local wind load details (if exterior), and desired finish materials (e.g. brushed
+                    titanium, raw brass, anodized aluminum).
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Card 2 -->
+              <div class="faq-card">
+                <button class="faq-trigger collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                  What is the typical lead time for custom physical fabrication?
+                </button>
+                <div id="faqCollapse2" class="collapse" data-bs-parent="#contactFAQ">
+                  <div class="faq-content">
+                    Standard fabrication cycles range from 3 to 6 weeks, depending on dimensions, custom metal finishes,
+                    and engineering complexity. Production schedules are finalized immediately following shop-drawing
+                    sign-off.
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Card 3 -->
+              <div class="faq-card">
+                <button class="faq-trigger collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                  Do you provide professional physical mounting and installation services?
+                </button>
+                <div id="faqCollapse3" class="collapse" data-bs-parent="#contactFAQ">
+                  <div class="faq-content">
+                    Yes. We coordinate structural anchoring and power integration (for illuminated systems) via our
+                    global network of certified sign installers, guaranteeing structural warranty and local code
+                    compliance.
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Card 4 -->
+              <div class="faq-card">
+                <button class="faq-trigger collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                  Can you match specific architect-specified brand colors?
+                </button>
+                <div id="faqCollapse4" class="collapse" data-bs-parent="#contactFAQ">
+                  <div class="faq-content">
+                    Absolutely. We match paint coatings and metallic finishes against Pantone, RAL, and direct
+                    manufacturer formulas (such as Benjamin Moore or Sherwin Williams) using high-grade, UV-stable
+                    architectural polyurethanes.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section position-relative overflow-hidden"
+          style="height: 450px; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.2750379961603!2d-74.00424562424883!3d40.73061007138761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25990b2e88a09%3A0xe13c631ec19688df!2sWashington%20Square%20Park!5e0!3m2!1sen!2sus!4v1718621213456!5m2!1sen!2sus"
+            class="w-100 h-100 border-0"
+            style="filter: grayscale(1) contrast(1.2) opacity(0.85); transition: var(--transition-smooth);"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            onmouseover="this.style.filter='none'"
+            onmouseout="this.style.filter='grayscale(1) contrast(1.2) opacity(0.85)'"></iframe>
+        </section>
 
   </main>
 
   <!-- Success Modal -->
   <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content rounded-0 border-0 p-4" style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
+      <div class="modal-content rounded-0 border-0 p-4"
+        style="background-color: var(--bg-color); border: 1px solid var(--border-color) !important;">
         <div class="modal-body text-center">
-          <i class="bi bi-check-circle-fill text-success fs-1 mb-3 d-inline-block" style="color: var(--secondary-color) !important;"></i>
+          <i class="bi bi-check-circle-fill text-success fs-1 mb-3 d-inline-block"
+            style="color: var(--secondary-color) !important;"></i>
           <h3 class="mb-3" style="color: var(--primary-color);">Specification Logged</h3>
-          <p class="body-text mb-4">Our engineering estimators will review details and follow up with a blueprint draft.</p>
+          <p class="body-text mb-4">Our engineering estimators will review details and follow up with a blueprint draft.
+          </p>
           <button type="button" class="btn-premium btn-premium-primary" data-bs-dismiss="modal">Close</button>
         </div>
       </div>
@@ -284,9 +614,35 @@
       <div class="row g-5">
         <!-- Logo & Description -->
         <div class="col-lg-4">
-          <h4 class="text-white mb-4"><svg class="logo-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"> <defs> <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#F5A87B"/> <stop offset="50%" stop-color="#C87941"/> <stop offset="100%" stop-color="#884218"/> </linearGradient> <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse"> <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/> <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3"/> </linearGradient> </defs> <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04"/> <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5"/> <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3"/> <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5" stroke-linejoin="round"/> <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15"/> <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)"/> <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85"/> <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85"/> <circle cx="16" cy="9" r="1" fill="#FFFFFF"/> <circle cx="16" cy="16" r="1" fill="#FFFFFF"/> <circle cx="16" cy="23" r="1" fill="#FFFFFF"/> </svg>SIGNOVA</h4>
+          <h4 class="text-white mb-4"><svg class="logo-svg" viewBox="0 0 32 32" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="logoCopper" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F5A87B" />
+                  <stop offset="50%" stop-color="#C87941" />
+                  <stop offset="100%" stop-color="#884218" />
+                </linearGradient>
+                <linearGradient id="logoTitanium" x1="32" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#8A9BB0" stop-opacity="0.3" />
+                </linearGradient>
+              </defs>
+              <circle cx="16" cy="16" r="14" fill="url(#logoCopper)" opacity="0.04" />
+              <path d="M16 4V28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.5" />
+              <path d="M4 16H28" stroke="url(#logoTitanium)" stroke-width="1" stroke-dasharray="2 2" opacity="0.3" />
+              <path d="M16 6L25 11.2V20.8L16 26L7 20.8V11.2L16 6Z" stroke="url(#logoCopper)" stroke-width="1.5"
+                stroke-linejoin="round" />
+              <path d="M16 9L22 13V19L16 23L10 19V13L16 9Z" fill="url(#logoCopper)" opacity="0.15" />
+              <path d="M16 9L22 12.5V16L16 12.5L10 16V12.5L16 9Z" fill="url(#logoCopper)" />
+              <path d="M16 16L22 19.5V23L16 19.5L10 23V19.5L16 16Z" fill="url(#logoCopper)" opacity="0.85" />
+              <path d="M15 8H17V24H15V8Z" fill="url(#logoTitanium)" opacity="0.85" />
+              <circle cx="16" cy="9" r="1" fill="#FFFFFF" />
+              <circle cx="16" cy="16" r="1" fill="#FFFFFF" />
+              <circle cx="16" cy="23" r="1" fill="#FFFFFF" />
+            </svg>SIGNOVA</h4>
           <p class="mb-4">
-            High-end sign manufacturing and architectural wayfinding studio. Shaping corporate spaces with structural typography and clean material selections.
+            High-end sign manufacturing and architectural wayfinding studio. Shaping corporate spaces with structural
+            typography and clean material selections.
           </p>
           <div class="d-flex gap-3">
             <a href="#" class="text-white-50" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
@@ -318,7 +674,8 @@
           <p class="mb-4">Receive material release updates and wayfinding design patterns.</p>
           <form class="validated-form" novalidate>
             <div class="input-group">
-              <input type="email" class="form-control-premium bg-dark border-secondary text-white" placeholder="Email Address" required aria-label="Email Address">
+              <input type="email" class="form-control-premium bg-dark border-secondary text-white"
+                placeholder="Email Address" required aria-label="Email Address">
               <button class="btn-premium btn-premium-accent" type="submit">Subscribe</button>
             </div>
           </form>
@@ -346,4 +703,5 @@
   </button>
 
 </body>
+
 </html>
